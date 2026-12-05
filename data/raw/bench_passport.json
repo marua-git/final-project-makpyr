@@ -1,0 +1,72 @@
+[
+  {
+    "session_id": "pilot",
+    "run_file": "run_20261206_0011.jsonl",
+    "host": "MacBook-Air-Maru",
+    "started": "2026-12-06T00:11:45",
+    "hardware": {
+      "model_name": "MacBook Air",
+      "model_identifier": "Mac16,12",
+      "chip": "Apple M4",
+      "cores": "10 (4 performance and 6 efficiency)",
+      "memory": "24 GB",
+      "macos": "15.6",
+      "python": "3.12.16",
+      "timestamp": "2026-12-06T00:11:45"
+    },
+    "power_at_start": {
+      "power_source": "ac",
+      "battery_pct": 51,
+      "low_power_mode": 0,
+      "thermal_state": "nominal",
+      "pmset_therm": "none"
+    },
+    "versions": {
+      "ollama": "0.40.21",
+      "vlm_models": {
+        "hf.co/ggml-org/Qwen2.5-VL-7B-Instruct-GGUF:Q4_K_M": {
+          "digest": "5cd40f869e9b8a20f21ffbf6cda775a856bd859833df8ef56c3589b261160a56",
+          "size_bytes": 5536192885,
+          "quantization": "Q4_K_M",
+          "parameter_size": "7.62B"
+        },
+        "hf.co/ggml-org/Qwen2.5-VL-3B-Instruct-GGUF:Q4_K_M": {
+          "digest": "e20fe1d88de453acbf858ccad7bda8aa6a754af081cdb924452a78d57e4fe91a",
+          "size_bytes": 2774659925,
+          "quantization": "Q4_K_M",
+          "parameter_size": "3.09B"
+        }
+      },
+      "tesseract": "tesseract 5.5.3",
+      "tesseract_langs": "eng+rus+kaz",
+      "tessdata_sha256": {
+        "eng.traineddata": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+        "kaz.traineddata": "fcc01eed3815a42b9c6321c4c9d3606f39b166cbf95ade98b7d8d12063eae53d",
+        "osd.traineddata": "9cf5d576fcc47564f11265841e5ca839001e7e6f38ff7f7aacf46d15a96b00ff",
+        "rus.traineddata": "e16e5e036cce1d9ec2b00063cf8b54472625b9e14d893a169e2b0dedeb4df225"
+      },
+      "easyocr_langs": [
+        "ru",
+        "en"
+      ],
+      "whisper_repo": "mlx-community/whisper-large-v3-turbo",
+      "tts": "macOS say, voices {\"ru\": \"Milena\", \"en\": \"Samantha\", \"kz\": \"Milena\"}",
+      "stage_timeout_s": 30,
+      "python_packages": {
+        "pandas": "3.1.2",
+        "numpy": "2.5.5",
+        "pillow": "13.0.0",
+        "requests": "2.34.2",
+        "pytesseract": "0.3.13",
+        "easyocr": "1.7.2",
+        "torch": "2.15.0",
+        "mlx": "0.32.5",
+        "mlx-whisper": "0.4.3",
+        "openpyxl": "3.1.5",
+        "scipy": "1.18.1",
+        "statsmodels": "0.15.0",
+        "scikit-learn": "1.9.1"
+      }
+    }
+  }
+]

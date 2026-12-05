@@ -20,3 +20,7 @@ data/raw/audio/*
 # OS
 .DS_Store
 Thumbs.db
+
+# Local build/cache and big downloads (recreated by scripts)
+.cache/
+data/raw/coco/

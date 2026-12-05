@@ -1,0 +1,982 @@
+task_id,block,image_id,query_type,question_text,lang,reference,followup_of,pair_id,context,network,asr_on,snr,model_vlm,ocr_engine,noise_type,audio_file,tts_voice,audio_ms,unit,session_plan,run_order
+T0001,A,A_en_t01_small_none,read_text,What is written here?,en,Pharmacy open 24 hours,,,none,offline,False,,,tesseract,,,,,A_en_t01_small_none,1,30
+T0002,A,A_en_t01_small_none,read_text,What is written here?,en,Pharmacy open 24 hours,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t01_small_none,1,31
+T0003,A,A_en_t02_small_none,read_text,What is written here?,en,Exit only,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t02_small_none,3,212
+T0004,A,A_en_t02_small_none,read_text,What is written here?,en,Exit only,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t02_small_none,3,211
+T0005,A,A_en_t03_small_none,read_text,What is written here?,en,Caution: slippery floor,,,none,offline,False,,,tesseract,,,,,A_en_t03_small_none,1,111
+T0006,A,A_en_t03_small_none,read_text,What is written here?,en,Caution: slippery floor,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t03_small_none,1,112
+T0007,A,A_en_t04_small_none,read_text,What is written here?,en,No smoking,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t04_small_none,2,61
+T0008,A,A_en_t04_small_none,read_text,What is written here?,en,No smoking,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t04_small_none,2,60
+T0009,A,A_en_t05_small_none,read_text,What is written here?,en,Bus stop,,,none,offline,True,20,,tesseract,babble,T0009.wav,Daniel,1221.0,A_en_t05_small_none,3,175
+T0010,A,A_en_t05_small_none,read_text,What is written here?,en,Bus stop,,,none,offline,False,,,easyocr,,,,,A_en_t05_small_none,3,176
+T0011,A,A_en_t06_small_none,read_text,What is written here?,en,Push the door,,,none,online,True,10,qwen2.5vl:7b,tesseract,babble,T0011.wav,Reed (English (US)),1181.0,A_en_t06_small_none,4,56
+T0012,A,A_en_t06_small_none,read_text,What is written here?,en,Push the door,,,none,offline,False,,,easyocr,,,,,A_en_t06_small_none,4,55
+T0013,A,A_en_t07_small_none,read_text,What is written here?,en,Staff only,,,none,online,True,20,qwen2.5vl:7b,tesseract,street,T0013.wav,Reed (English (US)),1181.0,A_en_t07_small_none,3,101
+T0014,A,A_en_t07_small_none,read_text,What is written here?,en,Staff only,,,none,offline,False,,,easyocr,,,,,A_en_t07_small_none,3,102
+T0015,A,A_en_t08_small_none,read_text,What is written here?,en,Elevator out of service,,,none,online,True,10,qwen2.5vl:7b,tesseract,street,T0015.wav,Reed (English (US)),1181.0,A_en_t08_small_none,1,70
+T0016,A,A_en_t08_small_none,read_text,What is written here?,en,Elevator out of service,,,none,offline,False,,,easyocr,,,,,A_en_t08_small_none,1,69
+T0017,A,A_en_t03_small_blur,read_text,What is written here?,en,Caution: slippery floor,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t03_small_blur,3,190
+T0018,A,A_en_t03_small_blur,read_text,What is written here?,en,Caution: slippery floor,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t03_small_blur,3,191
+T0019,A,A_en_t04_small_blur,read_text,What is written here?,en,No smoking,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_en_t04_small_blur,1,11
+T0020,A,A_en_t04_small_blur,read_text,What is written here?,en,No smoking,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_en_t04_small_blur,1,12
+T0021,A,A_en_t05_small_blur,read_text,What is written here?,en,Bus stop,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t05_small_blur,4,104
+T0022,A,A_en_t05_small_blur,read_text,What is written here?,en,Bus stop,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_en_t05_small_blur,4,103
+T0023,A,A_en_t06_small_blur,read_text,What is written here?,en,Push the door,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t06_small_blur,1,139
+T0024,A,A_en_t06_small_blur,read_text,What is written here?,en,Push the door,,,none,offline,False,,,easyocr,,,,,A_en_t06_small_blur,1,140
+T0025,A,A_en_t07_small_blur,read_text,What is written here?,en,Staff only,,,none,offline,False,,,tesseract,,,,,A_en_t07_small_blur,3,165
+T0026,A,A_en_t07_small_blur,read_text,What is written here?,en,Staff only,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t07_small_blur,3,164
+T0027,A,A_en_t08_small_blur,read_text,What is written here?,en,Elevator out of service,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t08_small_blur,3,217
+T0028,A,A_en_t08_small_blur,read_text,What is written here?,en,Elevator out of service,,,none,offline,True,10,,easyocr,street,T0028.wav,Reed (English (US)),1181.0,A_en_t08_small_blur,3,218
+T0029,A,A_en_t09_small_blur,read_text,What is written here?,en,Green tea 450 tg,,,none,online,True,20,qwen2.5vl:7b,tesseract,street,T0029.wav,Daniel,1221.0,A_en_t09_small_blur,3,193
+T0030,A,A_en_t09_small_blur,read_text,What is written here?,en,Green tea 450 tg,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t09_small_blur,3,192
+T0031,A,A_en_t10_small_blur,read_text,What is written here?,en,Chicken noodle soup,,,none,offline,False,,,tesseract,,,,,A_en_t10_small_blur,2,28
+T0032,A,A_en_t10_small_blur,read_text,What is written here?,en,Chicken noodle soup,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t10_small_blur,2,27
+T0033,A,A_en_t05_small_dark,read_text,What is written here?,en,Bus stop,,,none,online,True,10,qwen2.5vl:7b,tesseract,street,T0033.wav,Daniel,1221.0,A_en_t05_small_dark,2,58
+T0034,A,A_en_t05_small_dark,read_text,What is written here?,en,Bus stop,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_en_t05_small_dark,2,59
+T0035,A,A_en_t06_small_dark,read_text,What is written here?,en,Push the door,,,none,offline,False,,,tesseract,,,,,A_en_t06_small_dark,4,50
+T0036,A,A_en_t06_small_dark,read_text,What is written here?,en,Push the door,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t06_small_dark,4,49
+T0037,A,A_en_t07_small_dark,read_text,What is written here?,en,Staff only,,,none,online,True,10,qwen2.5vl:7b,tesseract,babble,T0037.wav,Reed (English (US)),1181.0,A_en_t07_small_dark,3,64
+T0038,A,A_en_t07_small_dark,read_text,What is written here?,en,Staff only,,,none,online,True,20,qwen2.5vl:3b,easyocr,babble,T0038.wav,Flo (English (US)),1181.0,A_en_t07_small_dark,3,63
+T0039,A,A_en_t08_small_dark,read_text,What is written here?,en,Elevator out of service,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t08_small_dark,2,30
+T0040,A,A_en_t08_small_dark,read_text,What is written here?,en,Elevator out of service,,,none,offline,False,,,easyocr,,,,,A_en_t08_small_dark,2,29
+T0041,A,A_en_t09_small_dark,read_text,What is written here?,en,Green tea 450 tg,,,none,offline,False,,,tesseract,,,,,A_en_t09_small_dark,1,245
+T0042,A,A_en_t09_small_dark,read_text,What is written here?,en,Green tea 450 tg,,,none,online,True,clean,qwen2.5vl:3b,easyocr,street,T0042.wav,Samantha,966.0,A_en_t09_small_dark,1,244
+T0043,A,A_en_t10_small_dark,read_text,What is written here?,en,Chicken noodle soup,,,none,online,True,20,qwen2.5vl:7b,tesseract,street,T0043.wav,Samantha,966.0,A_en_t10_small_dark,4,235
+T0044,A,A_en_t10_small_dark,read_text,What is written here?,en,Chicken noodle soup,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t10_small_dark,4,234
+T0045,A,A_en_t11_small_dark,read_text,What is written here?,en,Breakfast until 11:00,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t11_small_dark,3,44
+T0046,A,A_en_t11_small_dark,read_text,What is written here?,en,Breakfast until 11:00,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_en_t11_small_dark,3,43
+T0047,A,A_en_t12_small_dark,read_text,What is written here?,en,Coffee of the day,,,none,online,True,10,qwen2.5vl:7b,tesseract,babble,T0047.wav,Samantha,966.0,A_en_t12_small_dark,1,118
+T0048,A,A_en_t12_small_dark,read_text,What is written here?,en,Coffee of the day,,,none,online,True,20,qwen2.5vl:7b,easyocr,babble,T0048.wav,Reed (English (US)),1181.0,A_en_t12_small_dark,1,119
+T0049,A,A_en_t07_small_tilt,read_text,What is written here?,en,Staff only,,,none,online,True,20,qwen2.5vl:7b,tesseract,street,T0049.wav,Daniel,1221.0,A_en_t07_small_tilt,3,49
+T0050,A,A_en_t07_small_tilt,read_text,What is written here?,en,Staff only,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t07_small_tilt,3,48
+T0051,A,A_en_t08_small_tilt,read_text,What is written here?,en,Elevator out of service,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t08_small_tilt,3,36
+T0052,A,A_en_t08_small_tilt,read_text,What is written here?,en,Elevator out of service,,,none,online,True,10,qwen2.5vl:7b,easyocr,street,T0052.wav,Flo (English (US)),1181.0,A_en_t08_small_tilt,3,37
+T0053,A,A_en_t09_small_tilt,read_text,What is written here?,en,Green tea 450 tg,,,none,online,True,20,qwen2.5vl:7b,tesseract,street,T0053.wav,Daniel,1221.0,A_en_t09_small_tilt,4,69
+T0054,A,A_en_t09_small_tilt,read_text,What is written here?,en,Green tea 450 tg,,,none,online,True,clean,qwen2.5vl:3b,easyocr,street,T0054.wav,Daniel,1221.0,A_en_t09_small_tilt,4,70
+T0055,A,A_en_t10_small_tilt,read_text,What is written here?,en,Chicken noodle soup,,,none,online,True,20,qwen2.5vl:7b,tesseract,babble,T0055.wav,Samantha,966.0,A_en_t10_small_tilt,4,184
+T0056,A,A_en_t10_small_tilt,read_text,What is written here?,en,Chicken noodle soup,,,none,offline,False,,,easyocr,,,,,A_en_t10_small_tilt,4,185
+T0057,A,A_en_t11_small_tilt,read_text,What is written here?,en,Breakfast until 11:00,,,none,online,True,20,qwen2.5vl:7b,tesseract,street,T0057.wav,Reed (English (US)),1181.0,A_en_t11_small_tilt,1,165
+T0058,A,A_en_t11_small_tilt,read_text,What is written here?,en,Breakfast until 11:00,,,none,online,True,clean,qwen2.5vl:7b,easyocr,street,T0058.wav,Daniel,1221.0,A_en_t11_small_tilt,1,166
+T0059,A,A_en_t12_small_tilt,read_text,What is written here?,en,Coffee of the day,,,none,online,True,20,qwen2.5vl:7b,tesseract,babble,T0059.wav,Samantha,966.0,A_en_t12_small_tilt,3,77
+T0060,A,A_en_t12_small_tilt,read_text,What is written here?,en,Coffee of the day,,,none,online,True,clean,qwen2.5vl:3b,easyocr,street,T0060.wav,Daniel,1221.0,A_en_t12_small_tilt,3,76
+T0061,A,A_en_t13_small_tilt,read_text,What is written here?,en,Apple pie with ice cream,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_en_t13_small_tilt,1,7
+T0062,A,A_en_t13_small_tilt,read_text,What is written here?,en,Apple pie with ice cream,,,none,offline,False,,,easyocr,,,,,A_en_t13_small_tilt,1,6
+T0063,A,A_en_t14_small_tilt,read_text,What is written here?,en,Lunch set 2500 tg,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_en_t14_small_tilt,3,51
+T0064,A,A_en_t14_small_tilt,read_text,What is written here?,en,Lunch set 2500 tg,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t14_small_tilt,3,50
+T0065,A,A_en_t09_medium_none,read_text,What is written here?,en,Green tea 450 tg,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t09_medium_none,4,182
+T0066,A,A_en_t09_medium_none,read_text,What is written here?,en,Green tea 450 tg,,,none,offline,True,20,,easyocr,babble,T0066.wav,Daniel,1221.0,A_en_t09_medium_none,4,183
+T0067,A,A_en_t10_medium_none,read_text,What is written here?,en,Chicken noodle soup,,,none,offline,True,20,,tesseract,street,T0067.wav,Samantha,966.0,A_en_t10_medium_none,4,25
+T0068,A,A_en_t10_medium_none,read_text,What is written here?,en,Chicken noodle soup,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_en_t10_medium_none,4,26
+T0069,A,A_en_t11_medium_none,read_text,What is written here?,en,Breakfast until 11:00,,,none,offline,False,,,tesseract,,,,,A_en_t11_medium_none,3,214
+T0070,A,A_en_t11_medium_none,read_text,What is written here?,en,Breakfast until 11:00,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_en_t11_medium_none,3,213
+T0071,A,A_en_t12_medium_none,read_text,What is written here?,en,Coffee of the day,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t12_medium_none,4,164
+T0072,A,A_en_t12_medium_none,read_text,What is written here?,en,Coffee of the day,,,none,offline,True,10,,easyocr,street,T0072.wav,Samantha,966.0,A_en_t12_medium_none,4,163
+T0073,A,A_en_t13_medium_none,read_text,What is written here?,en,Apple pie with ice cream,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t13_medium_none,1,93
+T0074,A,A_en_t13_medium_none,read_text,What is written here?,en,Apple pie with ice cream,,,none,offline,True,clean,,easyocr,babble,T0074.wav,Daniel,1221.0,A_en_t13_medium_none,1,94
+T0075,A,A_en_t14_medium_none,read_text,What is written here?,en,Lunch set 2500 tg,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t14_medium_none,2,116
+T0076,A,A_en_t14_medium_none,read_text,What is written here?,en,Lunch set 2500 tg,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t14_medium_none,2,115
+T0077,A,A_en_t15_medium_none,read_text,What is written here?,en,"Milk 2.5% fat, 1 litre",,,none,offline,False,,,tesseract,,,,,A_en_t15_medium_none,4,137
+T0078,A,A_en_t15_medium_none,read_text,What is written here?,en,"Milk 2.5% fat, 1 litre",,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t15_medium_none,4,138
+T0079,A,A_en_t16_medium_none,read_text,What is written here?,en,Best before 12.03.2027,,,none,offline,False,,,tesseract,,,,,A_en_t16_medium_none,2,20
+T0080,A,A_en_t16_medium_none,read_text,What is written here?,en,Best before 12.03.2027,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t16_medium_none,2,21
+T0081,A,A_en_t11_medium_blur,read_text,What is written here?,en,Breakfast until 11:00,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t11_medium_blur,1,194
+T0082,A,A_en_t11_medium_blur,read_text,What is written here?,en,Breakfast until 11:00,,,none,online,True,10,qwen2.5vl:7b,easyocr,street,T0082.wav,Flo (English (US)),1181.0,A_en_t11_medium_blur,1,195
+T0083,A,A_en_t12_medium_blur,read_text,What is written here?,en,Coffee of the day,,,none,offline,False,,,tesseract,,,,,A_en_t12_medium_blur,1,172
+T0084,A,A_en_t12_medium_blur,read_text,What is written here?,en,Coffee of the day,,,none,offline,True,20,,easyocr,street,T0084.wav,Reed (English (US)),1181.0,A_en_t12_medium_blur,1,173
+T0085,A,A_en_t13_medium_blur,read_text,What is written here?,en,Apple pie with ice cream,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t13_medium_blur,4,40
+T0086,A,A_en_t13_medium_blur,read_text,What is written here?,en,Apple pie with ice cream,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_en_t13_medium_blur,4,39
+T0087,A,A_en_t14_medium_blur,read_text,What is written here?,en,Lunch set 2500 tg,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t14_medium_blur,4,206
+T0088,A,A_en_t14_medium_blur,read_text,What is written here?,en,Lunch set 2500 tg,,,none,offline,False,,,easyocr,,,,,A_en_t14_medium_blur,4,207
+T0089,A,A_en_t15_medium_blur,read_text,What is written here?,en,"Milk 2.5% fat, 1 litre",,,none,online,True,20,qwen2.5vl:3b,tesseract,street,T0089.wav,Reed (English (US)),1181.0,A_en_t15_medium_blur,4,159
+T0090,A,A_en_t15_medium_blur,read_text,What is written here?,en,"Milk 2.5% fat, 1 litre",,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t15_medium_blur,4,160
+T0091,A,A_en_t16_medium_blur,read_text,What is written here?,en,Best before 12.03.2027,,,none,online,True,10,qwen2.5vl:7b,tesseract,babble,T0091.wav,Flo (English (US)),1181.0,A_en_t16_medium_blur,1,56
+T0092,A,A_en_t16_medium_blur,read_text,What is written here?,en,Best before 12.03.2027,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t16_medium_blur,1,55
+T0093,A,A_en_t17_medium_blur,read_text,What is written here?,en,Keep refrigerated,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_en_t17_medium_blur,4,44
+T0094,A,A_en_t17_medium_blur,read_text,What is written here?,en,Keep refrigerated,,,none,online,True,clean,qwen2.5vl:7b,easyocr,babble,T0094.wav,Samantha,966.0,A_en_t17_medium_blur,4,45
+T0095,A,A_en_t18_medium_blur,read_text,What is written here?,en,Shake well before use,,,none,offline,True,10,,tesseract,street,T0095.wav,Samantha,966.0,A_en_t18_medium_blur,3,182
+T0096,A,A_en_t18_medium_blur,read_text,What is written here?,en,Shake well before use,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t18_medium_blur,3,181
+T0097,A,A_en_t13_medium_dark,read_text,What is written here?,en,Apple pie with ice cream,,,none,online,True,20,qwen2.5vl:7b,tesseract,babble,T0097.wav,Reed (English (US)),1181.0,A_en_t13_medium_dark,4,233
+T0098,A,A_en_t13_medium_dark,read_text,What is written here?,en,Apple pie with ice cream,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t13_medium_dark,4,232
+T0099,A,A_en_t14_medium_dark,read_text,What is written here?,en,Lunch set 2500 tg,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t14_medium_dark,4,210
+T0100,A,A_en_t14_medium_dark,read_text,What is written here?,en,Lunch set 2500 tg,,,none,online,True,20,qwen2.5vl:3b,easyocr,street,T0100.wav,Reed (English (US)),1181.0,A_en_t14_medium_dark,4,211
+T0101,A,A_en_t15_medium_dark,read_text,What is written here?,en,"Milk 2.5% fat, 1 litre",,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t15_medium_dark,1,223
+T0102,A,A_en_t15_medium_dark,read_text,What is written here?,en,"Milk 2.5% fat, 1 litre",,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_en_t15_medium_dark,1,222
+T0103,A,A_en_t16_medium_dark,read_text,What is written here?,en,Best before 12.03.2027,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t16_medium_dark,4,168
+T0104,A,A_en_t16_medium_dark,read_text,What is written here?,en,Best before 12.03.2027,,,none,online,True,clean,qwen2.5vl:7b,easyocr,street,T0104.wav,Reed (English (US)),1181.0,A_en_t16_medium_dark,4,169
+T0105,A,A_en_t17_medium_dark,read_text,What is written here?,en,Keep refrigerated,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t17_medium_dark,3,216
+T0106,A,A_en_t17_medium_dark,read_text,What is written here?,en,Keep refrigerated,,,none,offline,False,,,easyocr,,,,,A_en_t17_medium_dark,3,215
+T0107,A,A_en_t18_medium_dark,read_text,What is written here?,en,Shake well before use,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t18_medium_dark,2,203
+T0108,A,A_en_t18_medium_dark,read_text,What is written here?,en,Shake well before use,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t18_medium_dark,2,204
+T0109,A,A_en_t19_medium_dark,read_text,What is written here?,en,Store in a dry place,,,none,offline,False,,,tesseract,,,,,A_en_t19_medium_dark,3,225
+T0110,A,A_en_t19_medium_dark,read_text,What is written here?,en,Store in a dry place,,,none,offline,True,20,,easyocr,street,T0110.wav,Daniel,1221.0,A_en_t19_medium_dark,3,224
+T0111,A,A_en_t20_medium_dark,read_text,What is written here?,en,"Furniture shop, second floor",,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t20_medium_dark,1,15
+T0112,A,A_en_t20_medium_dark,read_text,What is written here?,en,"Furniture shop, second floor",,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t20_medium_dark,1,16
+T0113,A,A_en_t15_medium_tilt,read_text,What is written here?,en,"Milk 2.5% fat, 1 litre",,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t15_medium_tilt,3,16
+T0114,A,A_en_t15_medium_tilt,read_text,What is written here?,en,"Milk 2.5% fat, 1 litre",,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_en_t15_medium_tilt,3,15
+T0115,A,A_en_t16_medium_tilt,read_text,What is written here?,en,Best before 12.03.2027,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_en_t16_medium_tilt,1,47
+T0116,A,A_en_t16_medium_tilt,read_text,What is written here?,en,Best before 12.03.2027,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t16_medium_tilt,1,46
+T0117,A,A_en_t17_medium_tilt,read_text,What is written here?,en,Keep refrigerated,,,none,offline,False,,,tesseract,,,,,A_en_t17_medium_tilt,3,228
+T0118,A,A_en_t17_medium_tilt,read_text,What is written here?,en,Keep refrigerated,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_en_t17_medium_tilt,3,229
+T0119,A,A_en_t18_medium_tilt,read_text,What is written here?,en,Shake well before use,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t18_medium_tilt,3,100
+T0120,A,A_en_t18_medium_tilt,read_text,What is written here?,en,Shake well before use,,,none,online,True,10,qwen2.5vl:7b,easyocr,street,T0120.wav,Daniel,1221.0,A_en_t18_medium_tilt,3,99
+T0121,A,A_en_t19_medium_tilt,read_text,What is written here?,en,Store in a dry place,,,none,offline,False,,,tesseract,,,,,A_en_t19_medium_tilt,1,63
+T0122,A,A_en_t19_medium_tilt,read_text,What is written here?,en,Store in a dry place,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t19_medium_tilt,1,62
+T0123,A,A_en_t20_medium_tilt,read_text,What is written here?,en,"Furniture shop, second floor",,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_en_t20_medium_tilt,2,175
+T0124,A,A_en_t20_medium_tilt,read_text,What is written here?,en,"Furniture shop, second floor",,,none,offline,True,20,,easyocr,street,T0124.wav,Samantha,966.0,A_en_t20_medium_tilt,2,174
+T0125,A,A_en_t21_medium_tilt,read_text,What is written here?,en,Meeting moved to Friday,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t21_medium_tilt,4,189
+T0126,A,A_en_t21_medium_tilt,read_text,What is written here?,en,Meeting moved to Friday,,,none,online,True,clean,qwen2.5vl:7b,easyocr,babble,T0126.wav,Reed (English (US)),1181.0,A_en_t21_medium_tilt,4,190
+T0127,A,A_en_t22_medium_tilt,read_text,What is written here?,en,Library closes at 18:00,,,none,offline,False,,,tesseract,,,,,A_en_t22_medium_tilt,4,65
+T0128,A,A_en_t22_medium_tilt,read_text,What is written here?,en,Library closes at 18:00,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t22_medium_tilt,4,66
+T0129,A,A_en_t17_large_none,read_text,What is written here?,en,Keep refrigerated,,,none,online,True,20,qwen2.5vl:7b,tesseract,street,T0129.wav,Flo (English (US)),1181.0,A_en_t17_large_none,1,193
+T0130,A,A_en_t17_large_none,read_text,What is written here?,en,Keep refrigerated,,,none,online,True,clean,qwen2.5vl:3b,easyocr,street,T0130.wav,Reed (English (US)),1181.0,A_en_t17_large_none,1,192
+T0131,A,A_en_t18_large_none,read_text,What is written here?,en,Shake well before use,,,none,online,True,20,qwen2.5vl:7b,tesseract,street,T0131.wav,Samantha,966.0,A_en_t18_large_none,2,153
+T0132,A,A_en_t18_large_none,read_text,What is written here?,en,Shake well before use,,,none,offline,False,,,easyocr,,,,,A_en_t18_large_none,2,154
+T0133,A,A_en_t19_large_none,read_text,What is written here?,en,Store in a dry place,,,none,offline,False,,,tesseract,,,,,A_en_t19_large_none,1,49
+T0134,A,A_en_t19_large_none,read_text,What is written here?,en,Store in a dry place,,,none,online,True,10,qwen2.5vl:7b,easyocr,street,T0134.wav,Daniel,1221.0,A_en_t19_large_none,1,48
+T0135,A,A_en_t20_large_none,read_text,What is written here?,en,"Furniture shop, second floor",,,none,online,True,clean,qwen2.5vl:7b,tesseract,babble,T0135.wav,Reed (English (US)),1181.0,A_en_t20_large_none,4,123
+T0136,A,A_en_t20_large_none,read_text,What is written here?,en,"Furniture shop, second floor",,,none,online,True,clean,qwen2.5vl:7b,easyocr,babble,T0136.wav,Flo (English (US)),1181.0,A_en_t20_large_none,4,124
+T0137,A,A_en_t21_large_none,read_text,What is written here?,en,Meeting moved to Friday,,,none,online,True,10,qwen2.5vl:7b,tesseract,babble,T0137.wav,Reed (English (US)),1181.0,A_en_t21_large_none,4,120
+T0138,A,A_en_t21_large_none,read_text,What is written here?,en,Meeting moved to Friday,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t21_large_none,4,119
+T0139,A,A_en_t22_large_none,read_text,What is written here?,en,Library closes at 18:00,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t22_large_none,3,116
+T0140,A,A_en_t22_large_none,read_text,What is written here?,en,Library closes at 18:00,,,none,offline,False,,,easyocr,,,,,A_en_t22_large_none,3,115
+T0141,A,A_en_t23_large_none,read_text,What is written here?,en,Return books by Monday,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_en_t23_large_none,3,5
+T0142,A,A_en_t23_large_none,read_text,What is written here?,en,Return books by Monday,,,none,online,True,10,qwen2.5vl:3b,easyocr,babble,T0142.wav,Daniel,1221.0,A_en_t23_large_none,3,6
+T0143,A,A_en_t24_large_none,read_text,What is written here?,en,Wi-Fi password at reception,,,none,offline,True,10,,tesseract,street,T0143.wav,Flo (English (US)),1181.0,A_en_t24_large_none,3,244
+T0144,A,A_en_t24_large_none,read_text,What is written here?,en,Wi-Fi password at reception,,,none,online,True,clean,qwen2.5vl:7b,easyocr,street,T0144.wav,Samantha,966.0,A_en_t24_large_none,3,245
+T0145,A,A_en_t19_large_blur,read_text,What is written here?,en,Store in a dry place,,,none,online,True,10,qwen2.5vl:3b,tesseract,street,T0145.wav,Flo (English (US)),1181.0,A_en_t19_large_blur,2,5
+T0146,A,A_en_t19_large_blur,read_text,What is written here?,en,Store in a dry place,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t19_large_blur,2,6
+T0147,A,A_en_t20_large_blur,read_text,What is written here?,en,"Furniture shop, second floor",,,none,offline,False,,,tesseract,,,,,A_en_t20_large_blur,2,4
+T0148,A,A_en_t20_large_blur,read_text,What is written here?,en,"Furniture shop, second floor",,,none,offline,False,,,easyocr,,,,,A_en_t20_large_blur,2,3
+T0149,A,A_en_t21_large_blur,read_text,What is written here?,en,Meeting moved to Friday,,,none,online,True,clean,qwen2.5vl:3b,tesseract,babble,T0149.wav,Reed (English (US)),1181.0,A_en_t21_large_blur,1,87
+T0150,A,A_en_t21_large_blur,read_text,What is written here?,en,Meeting moved to Friday,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t21_large_blur,1,86
+T0151,A,A_en_t22_large_blur,read_text,What is written here?,en,Library closes at 18:00,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t22_large_blur,1,24
+T0152,A,A_en_t22_large_blur,read_text,What is written here?,en,Library closes at 18:00,,,none,offline,True,10,,easyocr,babble,T0152.wav,Samantha,966.0,A_en_t22_large_blur,1,23
+T0153,A,A_en_t23_large_blur,read_text,What is written here?,en,Return books by Monday,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t23_large_blur,2,22
+T0154,A,A_en_t23_large_blur,read_text,What is written here?,en,Return books by Monday,,,none,online,True,clean,qwen2.5vl:7b,easyocr,street,T0154.wav,Reed (English (US)),1181.0,A_en_t23_large_blur,2,23
+T0155,A,A_en_t24_large_blur,read_text,What is written here?,en,Wi-Fi password at reception,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t24_large_blur,3,35
+T0156,A,A_en_t24_large_blur,read_text,What is written here?,en,Wi-Fi password at reception,,,none,online,True,20,qwen2.5vl:7b,easyocr,street,T0156.wav,Samantha,966.0,A_en_t24_large_blur,3,34
+T0157,A,A_en_t01_large_blur,read_text,What is written here?,en,Pharmacy open 24 hours,,,none,online,True,10,qwen2.5vl:7b,tesseract,street,T0157.wav,Samantha,966.0,A_en_t01_large_blur,3,31
+T0158,A,A_en_t01_large_blur,read_text,What is written here?,en,Pharmacy open 24 hours,,,none,offline,True,20,,easyocr,street,T0158.wav,Daniel,1221.0,A_en_t01_large_blur,3,30
+T0159,A,A_en_t02_large_blur,read_text,What is written here?,en,Exit only,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t02_large_blur,2,16
+T0160,A,A_en_t02_large_blur,read_text,What is written here?,en,Exit only,,,none,offline,False,,,easyocr,,,,,A_en_t02_large_blur,2,17
+T0161,A,A_en_t21_large_dark,read_text,What is written here?,en,Meeting moved to Friday,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t21_large_dark,1,209
+T0162,A,A_en_t21_large_dark,read_text,What is written here?,en,Meeting moved to Friday,,,none,online,True,10,qwen2.5vl:3b,easyocr,babble,T0162.wav,Samantha,966.0,A_en_t21_large_dark,1,208
+T0163,A,A_en_t22_large_dark,read_text,What is written here?,en,Library closes at 18:00,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t22_large_dark,3,105
+T0164,A,A_en_t22_large_dark,read_text,What is written here?,en,Library closes at 18:00,,,none,offline,False,,,easyocr,,,,,A_en_t22_large_dark,3,106
+T0165,A,A_en_t23_large_dark,read_text,What is written here?,en,Return books by Monday,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t23_large_dark,4,34
+T0166,A,A_en_t23_large_dark,read_text,What is written here?,en,Return books by Monday,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t23_large_dark,4,35
+T0167,A,A_en_t24_large_dark,read_text,What is written here?,en,Wi-Fi password at reception,,,none,offline,False,,,tesseract,,,,,A_en_t24_large_dark,2,82
+T0168,A,A_en_t24_large_dark,read_text,What is written here?,en,Wi-Fi password at reception,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t24_large_dark,2,83
+T0169,A,A_en_t01_large_dark,read_text,What is written here?,en,Pharmacy open 24 hours,,,none,offline,True,20,,tesseract,babble,T0169.wav,Samantha,966.0,A_en_t01_large_dark,4,51
+T0170,A,A_en_t01_large_dark,read_text,What is written here?,en,Pharmacy open 24 hours,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_en_t01_large_dark,4,52
+T0171,A,A_en_t02_large_dark,read_text,What is written here?,en,Exit only,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t02_large_dark,3,163
+T0172,A,A_en_t02_large_dark,read_text,What is written here?,en,Exit only,,,none,offline,False,,,easyocr,,,,,A_en_t02_large_dark,3,162
+T0173,A,A_en_t03_large_dark,read_text,What is written here?,en,Caution: slippery floor,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t03_large_dark,2,124
+T0174,A,A_en_t03_large_dark,read_text,What is written here?,en,Caution: slippery floor,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t03_large_dark,2,125
+T0175,A,A_en_t04_large_dark,read_text,What is written here?,en,No smoking,,,none,offline,False,,,tesseract,,,,,A_en_t04_large_dark,4,242
+T0176,A,A_en_t04_large_dark,read_text,What is written here?,en,No smoking,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t04_large_dark,4,243
+T0177,A,A_en_t23_large_tilt,read_text,What is written here?,en,Return books by Monday,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t23_large_tilt,1,214
+T0178,A,A_en_t23_large_tilt,read_text,What is written here?,en,Return books by Monday,,,none,online,True,clean,qwen2.5vl:7b,easyocr,street,T0178.wav,Samantha,966.0,A_en_t23_large_tilt,1,215
+T0179,A,A_en_t24_large_tilt,read_text,What is written here?,en,Wi-Fi password at reception,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t24_large_tilt,4,111
+T0180,A,A_en_t24_large_tilt,read_text,What is written here?,en,Wi-Fi password at reception,,,none,online,True,20,qwen2.5vl:7b,easyocr,street,T0180.wav,Reed (English (US)),1181.0,A_en_t24_large_tilt,4,110
+T0181,A,A_en_t01_large_tilt,read_text,What is written here?,en,Pharmacy open 24 hours,,,none,offline,False,,,tesseract,,,,,A_en_t01_large_tilt,2,7
+T0182,A,A_en_t01_large_tilt,read_text,What is written here?,en,Pharmacy open 24 hours,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t01_large_tilt,2,8
+T0183,A,A_en_t02_large_tilt,read_text,What is written here?,en,Exit only,,,none,offline,False,,,tesseract,,,,,A_en_t02_large_tilt,1,211
+T0184,A,A_en_t02_large_tilt,read_text,What is written here?,en,Exit only,,,none,offline,True,10,,easyocr,street,T0184.wav,Samantha,966.0,A_en_t02_large_tilt,1,210
+T0185,A,A_en_t03_large_tilt,read_text,What is written here?,en,Caution: slippery floor,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t03_large_tilt,2,109
+T0186,A,A_en_t03_large_tilt,read_text,What is written here?,en,Caution: slippery floor,,,none,offline,False,,,easyocr,,,,,A_en_t03_large_tilt,2,110
+T0187,A,A_en_t04_large_tilt,read_text,What is written here?,en,No smoking,,,none,offline,True,clean,,tesseract,street,T0187.wav,Reed (English (US)),1181.0,A_en_t04_large_tilt,2,44
+T0188,A,A_en_t04_large_tilt,read_text,What is written here?,en,No smoking,,,none,offline,False,,,easyocr,,,,,A_en_t04_large_tilt,2,43
+T0189,A,A_en_t05_large_tilt,read_text,What is written here?,en,Bus stop,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_en_t05_large_tilt,4,6
+T0190,A,A_en_t05_large_tilt,read_text,What is written here?,en,Bus stop,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_en_t05_large_tilt,4,7
+T0191,A,A_en_t06_large_tilt,read_text,What is written here?,en,Push the door,,,none,offline,False,,,tesseract,,,,,A_en_t06_large_tilt,3,169
+T0192,A,A_en_t06_large_tilt,read_text,What is written here?,en,Push the door,,,none,offline,False,,,easyocr,,,,,A_en_t06_large_tilt,3,168
+T0193,A,A_ru_t01_small_none,read_text,Что здесь написано?,ru,Аптека работает круглосуточно,,,none,online,True,10,qwen2.5vl:7b,tesseract,street,T0193.wav,Milena,1355.0,A_ru_t01_small_none,2,111
+T0194,A,A_ru_t01_small_none,read_text,Что здесь написано?,ru,Аптека работает круглосуточно,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t01_small_none,2,112
+T0195,A,A_ru_t02_small_none,read_text,Что здесь написано?,ru,Только выход,,,none,offline,True,clean,,tesseract,street,T0195.wav,Milena,1355.0,A_ru_t02_small_none,2,114
+T0196,A,A_ru_t02_small_none,read_text,Что здесь написано?,ru,Только выход,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t02_small_none,2,113
+T0197,A,A_ru_t03_small_none,read_text,Что здесь написано?,ru,"Осторожно, скользкий пол",,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_ru_t03_small_none,3,179
+T0198,A,A_ru_t03_small_none,read_text,Что здесь написано?,ru,"Осторожно, скользкий пол",,,none,online,True,clean,qwen2.5vl:3b,easyocr,street,T0198.wav,Milena,1355.0,A_ru_t03_small_none,3,180
+T0199,A,A_ru_t04_small_none,read_text,Что здесь написано?,ru,Курение запрещено,,,none,online,True,10,qwen2.5vl:7b,tesseract,babble,T0199.wav,Milena,1355.0,A_ru_t04_small_none,2,232
+T0200,A,A_ru_t04_small_none,read_text,Что здесь написано?,ru,Курение запрещено,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t04_small_none,2,231
+T0201,A,A_ru_t05_small_none,read_text,Что здесь написано?,ru,Остановка автобуса,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_ru_t05_small_none,2,170
+T0202,A,A_ru_t05_small_none,read_text,Что здесь написано?,ru,Остановка автобуса,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t05_small_none,2,171
+T0203,A,A_ru_t06_small_none,read_text,Что здесь написано?,ru,Толкните дверь,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_ru_t06_small_none,1,72
+T0204,A,A_ru_t06_small_none,read_text,Что здесь написано?,ru,Толкните дверь,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_ru_t06_small_none,1,71
+T0205,A,A_ru_t07_small_none,read_text,Что здесь написано?,ru,Только для персонала,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_ru_t07_small_none,3,247
+T0206,A,A_ru_t07_small_none,read_text,Что здесь написано?,ru,Только для персонала,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t07_small_none,3,246
+T0207,A,A_ru_t08_small_none,read_text,Что здесь написано?,ru,Лифт не работает,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_ru_t08_small_none,2,101
+T0208,A,A_ru_t08_small_none,read_text,Что здесь написано?,ru,Лифт не работает,,,none,offline,True,clean,,easyocr,babble,T0208.wav,Milena,1355.0,A_ru_t08_small_none,2,100
+T0209,A,A_ru_t03_small_blur,read_text,Что здесь написано?,ru,"Осторожно, скользкий пол",,,none,online,True,clean,qwen2.5vl:3b,tesseract,babble,T0209.wav,Milena,1355.0,A_ru_t03_small_blur,2,33
+T0210,A,A_ru_t03_small_blur,read_text,Что здесь написано?,ru,"Осторожно, скользкий пол",,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t03_small_blur,2,34
+T0211,A,A_ru_t04_small_blur,read_text,Что здесь написано?,ru,Курение запрещено,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t04_small_blur,1,207
+T0212,A,A_ru_t04_small_blur,read_text,Что здесь написано?,ru,Курение запрещено,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t04_small_blur,1,206
+T0213,A,A_ru_t05_small_blur,read_text,Что здесь написано?,ru,Остановка автобуса,,,none,offline,False,,,tesseract,,,,,A_ru_t05_small_blur,4,247
+T0214,A,A_ru_t05_small_blur,read_text,Что здесь написано?,ru,Остановка автобуса,,,none,offline,False,,,easyocr,,,,,A_ru_t05_small_blur,4,248
+T0215,A,A_ru_t06_small_blur,read_text,Что здесь написано?,ru,Толкните дверь,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t06_small_blur,4,158
+T0216,A,A_ru_t06_small_blur,read_text,Что здесь написано?,ru,Толкните дверь,,,none,offline,False,,,easyocr,,,,,A_ru_t06_small_blur,4,157
+T0217,A,A_ru_t07_small_blur,read_text,Что здесь написано?,ru,Только для персонала,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t07_small_blur,4,71
+T0218,A,A_ru_t07_small_blur,read_text,Что здесь написано?,ru,Только для персонала,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t07_small_blur,4,72
+T0219,A,A_ru_t08_small_blur,read_text,Что здесь написано?,ru,Лифт не работает,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t08_small_blur,1,82
+T0220,A,A_ru_t08_small_blur,read_text,Что здесь написано?,ru,Лифт не работает,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t08_small_blur,1,83
+T0221,A,A_ru_t09_small_blur,read_text,Что здесь написано?,ru,Зелёный чай 450 тг,,,none,online,True,10,qwen2.5vl:7b,tesseract,babble,T0221.wav,Milena,1355.0,A_ru_t09_small_blur,1,65
+T0222,A,A_ru_t09_small_blur,read_text,Что здесь написано?,ru,Зелёный чай 450 тг,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_ru_t09_small_blur,1,64
+T0223,A,A_ru_t10_small_blur,read_text,Что здесь написано?,ru,Куриный суп с лапшой,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t10_small_blur,4,98
+T0224,A,A_ru_t10_small_blur,read_text,Что здесь написано?,ru,Куриный суп с лапшой,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t10_small_blur,4,99
+T0225,A,A_ru_t05_small_dark,read_text,Что здесь написано?,ru,Остановка автобуса,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t05_small_dark,1,141
+T0226,A,A_ru_t05_small_dark,read_text,Что здесь написано?,ru,Остановка автобуса,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t05_small_dark,1,142
+T0227,A,A_ru_t06_small_dark,read_text,Что здесь написано?,ru,Толкните дверь,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t06_small_dark,1,25
+T0228,A,A_ru_t06_small_dark,read_text,Что здесь написано?,ru,Толкните дверь,,,none,offline,False,,,easyocr,,,,,A_ru_t06_small_dark,1,26
+T0229,A,A_ru_t07_small_dark,read_text,Что здесь написано?,ru,Только для персонала,,,none,online,True,clean,qwen2.5vl:7b,tesseract,street,T0229.wav,Milena,1355.0,A_ru_t07_small_dark,3,78
+T0230,A,A_ru_t07_small_dark,read_text,Что здесь написано?,ru,Только для персонала,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t07_small_dark,3,79
+T0231,A,A_ru_t08_small_dark,read_text,Что здесь написано?,ru,Лифт не работает,,,none,offline,False,,,tesseract,,,,,A_ru_t08_small_dark,1,154
+T0232,A,A_ru_t08_small_dark,read_text,Что здесь написано?,ru,Лифт не работает,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t08_small_dark,1,153
+T0233,A,A_ru_t09_small_dark,read_text,Что здесь написано?,ru,Зелёный чай 450 тг,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_ru_t09_small_dark,4,19
+T0234,A,A_ru_t09_small_dark,read_text,Что здесь написано?,ru,Зелёный чай 450 тг,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t09_small_dark,4,18
+T0235,A,A_ru_t10_small_dark,read_text,Что здесь написано?,ru,Куриный суп с лапшой,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t10_small_dark,3,145
+T0236,A,A_ru_t10_small_dark,read_text,Что здесь написано?,ru,Куриный суп с лапшой,,,none,online,True,20,qwen2.5vl:3b,easyocr,street,T0236.wav,Milena,1355.0,A_ru_t10_small_dark,3,146
+T0237,A,A_ru_t11_small_dark,read_text,Что здесь написано?,ru,Завтрак до 11:00,,,none,online,True,10,qwen2.5vl:7b,tesseract,street,T0237.wav,Milena,1355.0,A_ru_t11_small_dark,2,74
+T0238,A,A_ru_t11_small_dark,read_text,Что здесь написано?,ru,Завтрак до 11:00,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t11_small_dark,2,75
+T0239,A,A_ru_t12_small_dark,read_text,Что здесь написано?,ru,Кофе дня,,,none,offline,True,clean,,tesseract,street,T0239.wav,Milena,1355.0,A_ru_t12_small_dark,3,89
+T0240,A,A_ru_t12_small_dark,read_text,Что здесь написано?,ru,Кофе дня,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t12_small_dark,3,88
+T0241,A,A_ru_t07_small_tilt,read_text,Что здесь написано?,ru,Только для персонала,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t07_small_tilt,2,148
+T0242,A,A_ru_t07_small_tilt,read_text,Что здесь написано?,ru,Только для персонала,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t07_small_tilt,2,147
+T0243,A,A_ru_t08_small_tilt,read_text,Что здесь написано?,ru,Лифт не работает,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_ru_t08_small_tilt,3,243
+T0244,A,A_ru_t08_small_tilt,read_text,Что здесь написано?,ru,Лифт не работает,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t08_small_tilt,3,242
+T0245,A,A_ru_t09_small_tilt,read_text,Что здесь написано?,ru,Зелёный чай 450 тг,,,none,online,True,10,qwen2.5vl:3b,tesseract,babble,T0245.wav,Milena,1355.0,A_ru_t09_small_tilt,4,121
+T0246,A,A_ru_t09_small_tilt,read_text,Что здесь написано?,ru,Зелёный чай 450 тг,,,none,online,True,clean,qwen2.5vl:3b,easyocr,babble,T0246.wav,Milena,1355.0,A_ru_t09_small_tilt,4,122
+T0247,A,A_ru_t10_small_tilt,read_text,Что здесь написано?,ru,Куриный суп с лапшой,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t10_small_tilt,1,113
+T0248,A,A_ru_t10_small_tilt,read_text,Что здесь написано?,ru,Куриный суп с лапшой,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t10_small_tilt,1,114
+T0249,A,A_ru_t11_small_tilt,read_text,Что здесь написано?,ru,Завтрак до 11:00,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t11_small_tilt,3,42
+T0250,A,A_ru_t11_small_tilt,read_text,Что здесь написано?,ru,Завтрак до 11:00,,,none,online,True,20,qwen2.5vl:7b,easyocr,street,T0250.wav,Milena,1355.0,A_ru_t11_small_tilt,3,41
+T0251,A,A_ru_t12_small_tilt,read_text,Что здесь написано?,ru,Кофе дня,,,none,offline,False,,,tesseract,,,,,A_ru_t12_small_tilt,3,128
+T0252,A,A_ru_t12_small_tilt,read_text,Что здесь написано?,ru,Кофе дня,,,none,online,True,20,qwen2.5vl:7b,easyocr,babble,T0252.wav,Milena,1355.0,A_ru_t12_small_tilt,3,129
+T0253,A,A_ru_t13_small_tilt,read_text,Что здесь написано?,ru,Яблочный пирог с мороженым,,,none,online,True,10,qwen2.5vl:3b,tesseract,babble,T0253.wav,Milena,1355.0,A_ru_t13_small_tilt,4,68
+T0254,A,A_ru_t13_small_tilt,read_text,Что здесь написано?,ru,Яблочный пирог с мороженым,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_ru_t13_small_tilt,4,67
+T0255,A,A_ru_t14_small_tilt,read_text,Что здесь написано?,ru,Комплексный обед 2500 тг,,,none,online,True,20,qwen2.5vl:3b,tesseract,babble,T0255.wav,Milena,1355.0,A_ru_t14_small_tilt,2,150
+T0256,A,A_ru_t14_small_tilt,read_text,Что здесь написано?,ru,Комплексный обед 2500 тг,,,none,offline,False,,,easyocr,,,,,A_ru_t14_small_tilt,2,149
+T0257,A,A_ru_t09_medium_none,read_text,Что здесь написано?,ru,Зелёный чай 450 тг,,,none,online,True,20,qwen2.5vl:7b,tesseract,street,T0257.wav,Milena,1355.0,A_ru_t09_medium_none,2,184
+T0258,A,A_ru_t09_medium_none,read_text,Что здесь написано?,ru,Зелёный чай 450 тг,,,none,online,True,clean,qwen2.5vl:7b,easyocr,babble,T0258.wav,Milena,1355.0,A_ru_t09_medium_none,2,183
+T0259,A,A_ru_t10_medium_none,read_text,Что здесь написано?,ru,Куриный суп с лапшой,,,none,online,True,20,qwen2.5vl:7b,tesseract,babble,T0259.wav,Milena,1355.0,A_ru_t10_medium_none,3,139
+T0260,A,A_ru_t10_medium_none,read_text,Что здесь написано?,ru,Куриный суп с лапшой,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t10_medium_none,3,138
+T0261,A,A_ru_t11_medium_none,read_text,Что здесь написано?,ru,Завтрак до 11:00,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_ru_t11_medium_none,3,238
+T0262,A,A_ru_t11_medium_none,read_text,Что здесь написано?,ru,Завтрак до 11:00,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t11_medium_none,3,237
+T0263,A,A_ru_t12_medium_none,read_text,Что здесь написано?,ru,Кофе дня,,,none,online,True,clean,qwen2.5vl:3b,tesseract,babble,T0263.wav,Milena,1355.0,A_ru_t12_medium_none,2,48
+T0264,A,A_ru_t12_medium_none,read_text,Что здесь написано?,ru,Кофе дня,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t12_medium_none,2,49
+T0265,A,A_ru_t13_medium_none,read_text,Что здесь написано?,ru,Яблочный пирог с мороженым,,,none,offline,True,20,,tesseract,babble,T0265.wav,Milena,1355.0,A_ru_t13_medium_none,3,3
+T0266,A,A_ru_t13_medium_none,read_text,Что здесь написано?,ru,Яблочный пирог с мороженым,,,none,offline,False,,,easyocr,,,,,A_ru_t13_medium_none,3,4
+T0267,A,A_ru_t14_medium_none,read_text,Что здесь написано?,ru,Комплексный обед 2500 тг,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t14_medium_none,2,151
+T0268,A,A_ru_t14_medium_none,read_text,Что здесь написано?,ru,Комплексный обед 2500 тг,,,none,offline,False,,,easyocr,,,,,A_ru_t14_medium_none,2,152
+T0269,A,A_ru_t15_medium_none,read_text,Что здесь написано?,ru,"Молоко 2,5% жирности, 1 литр",,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t15_medium_none,2,214
+T0270,A,A_ru_t15_medium_none,read_text,Что здесь написано?,ru,"Молоко 2,5% жирности, 1 литр",,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_ru_t15_medium_none,2,215
+T0271,A,A_ru_t16_medium_none,read_text,Что здесь написано?,ru,Годен до 12.03.2027,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_ru_t16_medium_none,1,190
+T0272,A,A_ru_t16_medium_none,read_text,Что здесь написано?,ru,Годен до 12.03.2027,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t16_medium_none,1,191
+T0273,A,A_ru_t11_medium_blur,read_text,Что здесь написано?,ru,Завтрак до 11:00,,,none,online,True,20,qwen2.5vl:3b,tesseract,babble,T0273.wav,Milena,1355.0,A_ru_t11_medium_blur,1,151
+T0274,A,A_ru_t11_medium_blur,read_text,Что здесь написано?,ru,Завтрак до 11:00,,,none,online,True,clean,qwen2.5vl:7b,easyocr,street,T0274.wav,Milena,1355.0,A_ru_t11_medium_blur,1,152
+T0275,A,A_ru_t12_medium_blur,read_text,Что здесь написано?,ru,Кофе дня,,,none,online,True,10,qwen2.5vl:7b,tesseract,street,T0275.wav,Milena,1355.0,A_ru_t12_medium_blur,4,5
+T0276,A,A_ru_t12_medium_blur,read_text,Что здесь написано?,ru,Кофе дня,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t12_medium_blur,4,4
+T0277,A,A_ru_t13_medium_blur,read_text,Что здесь написано?,ru,Яблочный пирог с мороженым,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_ru_t13_medium_blur,3,189
+T0278,A,A_ru_t13_medium_blur,read_text,Что здесь написано?,ru,Яблочный пирог с мороженым,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t13_medium_blur,3,188
+T0279,A,A_ru_t14_medium_blur,read_text,Что здесь написано?,ru,Комплексный обед 2500 тг,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_ru_t14_medium_blur,2,91
+T0280,A,A_ru_t14_medium_blur,read_text,Что здесь написано?,ru,Комплексный обед 2500 тг,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t14_medium_blur,2,92
+T0281,A,A_ru_t15_medium_blur,read_text,Что здесь написано?,ru,"Молоко 2,5% жирности, 1 литр",,,none,online,True,10,qwen2.5vl:7b,tesseract,street,T0281.wav,Milena,1355.0,A_ru_t15_medium_blur,4,73
+T0282,A,A_ru_t15_medium_blur,read_text,Что здесь написано?,ru,"Молоко 2,5% жирности, 1 литр",,,none,offline,False,,,easyocr,,,,,A_ru_t15_medium_blur,4,74
+T0283,A,A_ru_t16_medium_blur,read_text,Что здесь написано?,ru,Годен до 12.03.2027,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t16_medium_blur,2,77
+T0284,A,A_ru_t16_medium_blur,read_text,Что здесь написано?,ru,Годен до 12.03.2027,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_ru_t16_medium_blur,2,76
+T0285,A,A_ru_t17_medium_blur,read_text,Что здесь написано?,ru,Хранить в холодильнике,,,none,online,True,20,qwen2.5vl:3b,tesseract,street,T0285.wav,Milena,1355.0,A_ru_t17_medium_blur,3,167
+T0286,A,A_ru_t17_medium_blur,read_text,Что здесь написано?,ru,Хранить в холодильнике,,,none,offline,True,20,,easyocr,babble,T0286.wav,Milena,1355.0,A_ru_t17_medium_blur,3,166
+T0287,A,A_ru_t18_medium_blur,read_text,Что здесь написано?,ru,Перед употреблением взбалтывать,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t18_medium_blur,3,118
+T0288,A,A_ru_t18_medium_blur,read_text,Что здесь написано?,ru,Перед употреблением взбалтывать,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_ru_t18_medium_blur,3,117
+T0289,A,A_ru_t13_medium_dark,read_text,Что здесь написано?,ru,Яблочный пирог с мороженым,,,none,offline,False,,,tesseract,,,,,A_ru_t13_medium_dark,3,122
+T0290,A,A_ru_t13_medium_dark,read_text,Что здесь написано?,ru,Яблочный пирог с мороженым,,,none,offline,False,,,easyocr,,,,,A_ru_t13_medium_dark,3,123
+T0291,A,A_ru_t14_medium_dark,read_text,Что здесь написано?,ru,Комплексный обед 2500 тг,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_ru_t14_medium_dark,1,1
+T0292,A,A_ru_t14_medium_dark,read_text,Что здесь написано?,ru,Комплексный обед 2500 тг,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_ru_t14_medium_dark,1,2
+T0293,A,A_ru_t15_medium_dark,read_text,Что здесь написано?,ru,"Молоко 2,5% жирности, 1 литр",,,none,offline,False,,,tesseract,,,,,A_ru_t15_medium_dark,4,128
+T0294,A,A_ru_t15_medium_dark,read_text,Что здесь написано?,ru,"Молоко 2,5% жирности, 1 литр",,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t15_medium_dark,4,127
+T0295,A,A_ru_t16_medium_dark,read_text,Что здесь написано?,ru,Годен до 12.03.2027,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_ru_t16_medium_dark,4,113
+T0296,A,A_ru_t16_medium_dark,read_text,Что здесь написано?,ru,Годен до 12.03.2027,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t16_medium_dark,4,112
+T0297,A,A_ru_t17_medium_dark,read_text,Что здесь написано?,ru,Хранить в холодильнике,,,none,online,True,20,qwen2.5vl:7b,tesseract,babble,T0297.wav,Milena,1355.0,A_ru_t17_medium_dark,3,28
+T0298,A,A_ru_t17_medium_dark,read_text,Что здесь написано?,ru,Хранить в холодильнике,,,none,online,True,20,qwen2.5vl:7b,easyocr,babble,T0298.wav,Milena,1355.0,A_ru_t17_medium_dark,3,29
+T0299,A,A_ru_t18_medium_dark,read_text,Что здесь написано?,ru,Перед употреблением взбалтывать,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_ru_t18_medium_dark,2,229
+T0300,A,A_ru_t18_medium_dark,read_text,Что здесь написано?,ru,Перед употреблением взбалтывать,,,none,online,True,clean,qwen2.5vl:7b,easyocr,babble,T0300.wav,Milena,1355.0,A_ru_t18_medium_dark,2,230
+T0301,A,A_ru_t19_medium_dark,read_text,Что здесь написано?,ru,Хранить в сухом месте,,,none,offline,False,,,tesseract,,,,,A_ru_t19_medium_dark,3,104
+T0302,A,A_ru_t19_medium_dark,read_text,Что здесь написано?,ru,Хранить в сухом месте,,,none,online,True,10,qwen2.5vl:7b,easyocr,babble,T0302.wav,Milena,1355.0,A_ru_t19_medium_dark,3,103
+T0303,A,A_ru_t20_medium_dark,read_text,Что здесь написано?,ru,"Мебельный магазин, второй этаж",,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t20_medium_dark,4,240
+T0304,A,A_ru_t20_medium_dark,read_text,Что здесь написано?,ru,"Мебельный магазин, второй этаж",,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t20_medium_dark,4,241
+T0305,A,A_ru_t15_medium_tilt,read_text,Что здесь написано?,ru,"Молоко 2,5% жирности, 1 литр",,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t15_medium_tilt,3,83
+T0306,A,A_ru_t15_medium_tilt,read_text,Что здесь написано?,ru,"Молоко 2,5% жирности, 1 литр",,,none,online,True,10,qwen2.5vl:7b,easyocr,babble,T0306.wav,Milena,1355.0,A_ru_t15_medium_tilt,3,82
+T0307,A,A_ru_t16_medium_tilt,read_text,Что здесь написано?,ru,Годен до 12.03.2027,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t16_medium_tilt,4,53
+T0308,A,A_ru_t16_medium_tilt,read_text,Что здесь написано?,ru,Годен до 12.03.2027,,,none,offline,False,,,easyocr,,,,,A_ru_t16_medium_tilt,4,54
+T0309,A,A_ru_t17_medium_tilt,read_text,Что здесь написано?,ru,Хранить в холодильнике,,,none,online,True,10,qwen2.5vl:3b,tesseract,babble,T0309.wav,Milena,1355.0,A_ru_t17_medium_tilt,3,66
+T0310,A,A_ru_t17_medium_tilt,read_text,Что здесь написано?,ru,Хранить в холодильнике,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t17_medium_tilt,3,65
+T0311,A,A_ru_t18_medium_tilt,read_text,Что здесь написано?,ru,Перед употреблением взбалтывать,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t18_medium_tilt,3,81
+T0312,A,A_ru_t18_medium_tilt,read_text,Что здесь написано?,ru,Перед употреблением взбалтывать,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t18_medium_tilt,3,80
+T0313,A,A_ru_t19_medium_tilt,read_text,Что здесь написано?,ru,Хранить в сухом месте,,,none,online,True,20,qwen2.5vl:7b,tesseract,street,T0313.wav,Milena,1355.0,A_ru_t19_medium_tilt,4,195
+T0314,A,A_ru_t19_medium_tilt,read_text,Что здесь написано?,ru,Хранить в сухом месте,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t19_medium_tilt,4,194
+T0315,A,A_ru_t20_medium_tilt,read_text,Что здесь написано?,ru,"Мебельный магазин, второй этаж",,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t20_medium_tilt,4,84
+T0316,A,A_ru_t20_medium_tilt,read_text,Что здесь написано?,ru,"Мебельный магазин, второй этаж",,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_ru_t20_medium_tilt,4,85
+T0317,A,A_ru_t21_medium_tilt,read_text,Что здесь написано?,ru,Собрание перенесено на пятницу,,,none,offline,False,,,tesseract,,,,,A_ru_t21_medium_tilt,2,99
+T0318,A,A_ru_t21_medium_tilt,read_text,Что здесь написано?,ru,Собрание перенесено на пятницу,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t21_medium_tilt,2,98
+T0319,A,A_ru_t22_medium_tilt,read_text,Что здесь написано?,ru,Библиотека закрывается в 18:00,,,none,offline,False,,,tesseract,,,,,A_ru_t22_medium_tilt,2,155
+T0320,A,A_ru_t22_medium_tilt,read_text,Что здесь написано?,ru,Библиотека закрывается в 18:00,,,none,online,True,clean,qwen2.5vl:7b,easyocr,street,T0320.wav,Milena,1355.0,A_ru_t22_medium_tilt,2,156
+T0321,A,A_ru_t17_large_none,read_text,Что здесь написано?,ru,Хранить в холодильнике,,,none,offline,True,10,,tesseract,babble,T0321.wav,Milena,1355.0,A_ru_t17_large_none,2,224
+T0322,A,A_ru_t17_large_none,read_text,Что здесь написано?,ru,Хранить в холодильнике,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_ru_t17_large_none,2,225
+T0323,A,A_ru_t18_large_none,read_text,Что здесь написано?,ru,Перед употреблением взбалтывать,,,none,online,True,10,qwen2.5vl:7b,tesseract,babble,T0323.wav,Milena,1355.0,A_ru_t18_large_none,3,207
+T0324,A,A_ru_t18_large_none,read_text,Что здесь написано?,ru,Перед употреблением взбалтывать,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_ru_t18_large_none,3,206
+T0325,A,A_ru_t19_large_none,read_text,Что здесь написано?,ru,Хранить в сухом месте,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t19_large_none,1,189
+T0326,A,A_ru_t19_large_none,read_text,Что здесь написано?,ru,Хранить в сухом месте,,,none,offline,True,10,,easyocr,babble,T0326.wav,Milena,1355.0,A_ru_t19_large_none,1,188
+T0327,A,A_ru_t20_large_none,read_text,Что здесь написано?,ru,"Мебельный магазин, второй этаж",,,none,offline,False,,,tesseract,,,,,A_ru_t20_large_none,2,108
+T0328,A,A_ru_t20_large_none,read_text,Что здесь написано?,ru,"Мебельный магазин, второй этаж",,,none,offline,False,,,easyocr,,,,,A_ru_t20_large_none,2,107
+T0329,A,A_ru_t21_large_none,read_text,Что здесь написано?,ru,Собрание перенесено на пятницу,,,none,online,True,clean,qwen2.5vl:7b,tesseract,street,T0329.wav,Milena,1355.0,A_ru_t21_large_none,3,151
+T0330,A,A_ru_t21_large_none,read_text,Что здесь написано?,ru,Собрание перенесено на пятницу,,,none,offline,True,10,,easyocr,babble,T0330.wav,Milena,1355.0,A_ru_t21_large_none,3,150
+T0331,A,A_ru_t22_large_none,read_text,Что здесь написано?,ru,Библиотека закрывается в 18:00,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t22_large_none,4,87
+T0332,A,A_ru_t22_large_none,read_text,Что здесь написано?,ru,Библиотека закрывается в 18:00,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t22_large_none,4,86
+T0333,A,A_ru_t23_large_none,read_text,Что здесь написано?,ru,Вернуть книги до понедельника,,,none,online,True,clean,qwen2.5vl:7b,tesseract,babble,T0333.wav,Milena,1355.0,A_ru_t23_large_none,3,219
+T0334,A,A_ru_t23_large_none,read_text,Что здесь написано?,ru,Вернуть книги до понедельника,,,none,online,True,10,qwen2.5vl:7b,easyocr,street,T0334.wav,Milena,1355.0,A_ru_t23_large_none,3,220
+T0335,A,A_ru_t24_large_none,read_text,Что здесь написано?,ru,Пароль от Wi-Fi у администратора,,,none,offline,False,,,tesseract,,,,,A_ru_t24_large_none,2,102
+T0336,A,A_ru_t24_large_none,read_text,Что здесь написано?,ru,Пароль от Wi-Fi у администратора,,,none,offline,False,,,easyocr,,,,,A_ru_t24_large_none,2,103
+T0337,A,A_ru_t19_large_blur,read_text,Что здесь написано?,ru,Хранить в сухом месте,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t19_large_blur,3,24
+T0338,A,A_ru_t19_large_blur,read_text,Что здесь написано?,ru,Хранить в сухом месте,,,none,online,True,10,qwen2.5vl:3b,easyocr,street,T0338.wav,Milena,1355.0,A_ru_t19_large_blur,3,23
+T0339,A,A_ru_t20_large_blur,read_text,Что здесь написано?,ru,"Мебельный магазин, второй этаж",,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t20_large_blur,2,220
+T0340,A,A_ru_t20_large_blur,read_text,Что здесь написано?,ru,"Мебельный магазин, второй этаж",,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_ru_t20_large_blur,2,221
+T0341,A,A_ru_t21_large_blur,read_text,Что здесь написано?,ru,Собрание перенесено на пятницу,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t21_large_blur,2,157
+T0342,A,A_ru_t21_large_blur,read_text,Что здесь написано?,ru,Собрание перенесено на пятницу,,,none,online,True,clean,qwen2.5vl:3b,easyocr,street,T0342.wav,Milena,1355.0,A_ru_t21_large_blur,2,158
+T0343,A,A_ru_t22_large_blur,read_text,Что здесь написано?,ru,Библиотека закрывается в 18:00,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t22_large_blur,2,173
+T0344,A,A_ru_t22_large_blur,read_text,Что здесь написано?,ru,Библиотека закрывается в 18:00,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t22_large_blur,2,172
+T0345,A,A_ru_t23_large_blur,read_text,Что здесь написано?,ru,Вернуть книги до понедельника,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t23_large_blur,1,37
+T0346,A,A_ru_t23_large_blur,read_text,Что здесь написано?,ru,Вернуть книги до понедельника,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_ru_t23_large_blur,1,38
+T0347,A,A_ru_t24_large_blur,read_text,Что здесь написано?,ru,Пароль от Wi-Fi у администратора,,,none,offline,False,,,tesseract,,,,,A_ru_t24_large_blur,1,40
+T0348,A,A_ru_t24_large_blur,read_text,Что здесь написано?,ru,Пароль от Wi-Fi у администратора,,,none,online,True,clean,qwen2.5vl:3b,easyocr,babble,T0348.wav,Milena,1355.0,A_ru_t24_large_blur,1,39
+T0349,A,A_ru_t01_large_blur,read_text,Что здесь написано?,ru,Аптека работает круглосуточно,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t01_large_blur,2,218
+T0350,A,A_ru_t01_large_blur,read_text,Что здесь написано?,ru,Аптека работает круглосуточно,,,none,offline,True,10,,easyocr,street,T0350.wav,Milena,1355.0,A_ru_t01_large_blur,2,219
+T0351,A,A_ru_t02_large_blur,read_text,Что здесь написано?,ru,Только выход,,,none,online,True,clean,qwen2.5vl:3b,tesseract,street,T0351.wav,Milena,1355.0,A_ru_t02_large_blur,3,1
+T0352,A,A_ru_t02_large_blur,read_text,Что здесь написано?,ru,Только выход,,,none,online,True,20,qwen2.5vl:7b,easyocr,street,T0352.wav,Milena,1355.0,A_ru_t02_large_blur,3,2
+T0353,A,A_ru_t21_large_dark,read_text,Что здесь написано?,ru,Собрание перенесено на пятницу,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_ru_t21_large_dark,4,97
+T0354,A,A_ru_t21_large_dark,read_text,Что здесь написано?,ru,Собрание перенесено на пятницу,,,none,offline,False,,,easyocr,,,,,A_ru_t21_large_dark,4,96
+T0355,A,A_ru_t22_large_dark,read_text,Что здесь написано?,ru,Библиотека закрывается в 18:00,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t22_large_dark,3,86
+T0356,A,A_ru_t22_large_dark,read_text,Что здесь написано?,ru,Библиотека закрывается в 18:00,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_ru_t22_large_dark,3,87
+T0357,A,A_ru_t23_large_dark,read_text,Что здесь написано?,ru,Вернуть книги до понедельника,,,none,online,True,clean,qwen2.5vl:7b,tesseract,babble,T0357.wav,Milena,1355.0,A_ru_t23_large_dark,4,170
+T0358,A,A_ru_t23_large_dark,read_text,Что здесь написано?,ru,Вернуть книги до понедельника,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t23_large_dark,4,171
+T0359,A,A_ru_t24_large_dark,read_text,Что здесь написано?,ru,Пароль от Wi-Fi у администратора,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_ru_t24_large_dark,2,137
+T0360,A,A_ru_t24_large_dark,read_text,Что здесь написано?,ru,Пароль от Wi-Fi у администратора,,,none,online,True,10,qwen2.5vl:7b,easyocr,street,T0360.wav,Milena,1355.0,A_ru_t24_large_dark,2,136
+T0361,A,A_ru_t01_large_dark,read_text,Что здесь написано?,ru,Аптека работает круглосуточно,,,none,online,True,clean,qwen2.5vl:7b,tesseract,babble,T0361.wav,Milena,1355.0,A_ru_t01_large_dark,2,81
+T0362,A,A_ru_t01_large_dark,read_text,Что здесь написано?,ru,Аптека работает круглосуточно,,,none,online,True,20,qwen2.5vl:7b,easyocr,street,T0362.wav,Milena,1355.0,A_ru_t01_large_dark,2,80
+T0363,A,A_ru_t02_large_dark,read_text,Что здесь написано?,ru,Только выход,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t02_large_dark,1,85
+T0364,A,A_ru_t02_large_dark,read_text,Что здесь написано?,ru,Только выход,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_ru_t02_large_dark,1,84
+T0365,A,A_ru_t03_large_dark,read_text,Что здесь написано?,ru,"Осторожно, скользкий пол",,,none,offline,False,,,tesseract,,,,,A_ru_t03_large_dark,3,125
+T0366,A,A_ru_t03_large_dark,read_text,Что здесь написано?,ru,"Осторожно, скользкий пол",,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_ru_t03_large_dark,3,124
+T0367,A,A_ru_t04_large_dark,read_text,Что здесь написано?,ru,Курение запрещено,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t04_large_dark,2,129
+T0368,A,A_ru_t04_large_dark,read_text,Что здесь написано?,ru,Курение запрещено,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t04_large_dark,2,130
+T0369,A,A_ru_t23_large_tilt,read_text,Что здесь написано?,ru,Вернуть книги до понедельника,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t23_large_tilt,4,21
+T0370,A,A_ru_t23_large_tilt,read_text,Что здесь написано?,ru,Вернуть книги до понедельника,,,none,offline,False,,,easyocr,,,,,A_ru_t23_large_tilt,4,20
+T0371,A,A_ru_t24_large_tilt,read_text,Что здесь написано?,ru,Пароль от Wi-Fi у администратора,,,none,offline,True,10,,tesseract,babble,T0371.wav,Milena,1355.0,A_ru_t24_large_tilt,3,140
+T0372,A,A_ru_t24_large_tilt,read_text,Что здесь написано?,ru,Пароль от Wi-Fi у администратора,,,none,offline,True,20,,easyocr,street,T0372.wav,Milena,1355.0,A_ru_t24_large_tilt,3,141
+T0373,A,A_ru_t01_large_tilt,read_text,Что здесь написано?,ru,Аптека работает круглосуточно,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_ru_t01_large_tilt,1,163
+T0374,A,A_ru_t01_large_tilt,read_text,Что здесь написано?,ru,Аптека работает круглосуточно,,,none,offline,False,,,easyocr,,,,,A_ru_t01_large_tilt,1,164
+T0375,A,A_ru_t02_large_tilt,read_text,Что здесь написано?,ru,Только выход,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_ru_t02_large_tilt,1,225
+T0376,A,A_ru_t02_large_tilt,read_text,Что здесь написано?,ru,Только выход,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t02_large_tilt,1,224
+T0377,A,A_ru_t03_large_tilt,read_text,Что здесь написано?,ru,"Осторожно, скользкий пол",,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_ru_t03_large_tilt,2,235
+T0378,A,A_ru_t03_large_tilt,read_text,Что здесь написано?,ru,"Осторожно, скользкий пол",,,none,online,True,10,qwen2.5vl:7b,easyocr,babble,T0378.wav,Milena,1355.0,A_ru_t03_large_tilt,2,236
+T0379,A,A_ru_t04_large_tilt,read_text,Что здесь написано?,ru,Курение запрещено,,,none,online,True,10,qwen2.5vl:7b,tesseract,street,T0379.wav,Milena,1355.0,A_ru_t04_large_tilt,3,226
+T0380,A,A_ru_t04_large_tilt,read_text,Что здесь написано?,ru,Курение запрещено,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_ru_t04_large_tilt,3,227
+T0381,A,A_ru_t05_large_tilt,read_text,Что здесь написано?,ru,Остановка автобуса,,,none,online,True,10,qwen2.5vl:7b,tesseract,babble,T0381.wav,Milena,1355.0,A_ru_t05_large_tilt,2,202
+T0382,A,A_ru_t05_large_tilt,read_text,Что здесь написано?,ru,Остановка автобуса,,,none,offline,False,,,easyocr,,,,,A_ru_t05_large_tilt,2,201
+T0383,A,A_ru_t06_large_tilt,read_text,Что здесь написано?,ru,Толкните дверь,,,none,offline,False,,,tesseract,,,,,A_ru_t06_large_tilt,4,236
+T0384,A,A_ru_t06_large_tilt,read_text,Что здесь написано?,ru,Толкните дверь,,,none,offline,False,,,easyocr,,,,,A_ru_t06_large_tilt,4,237
+T0385,A,A_kz_t01_small_none,read_text,Мұнда не жазылған?,kz,Дәріхана тәулік бойы жұмыс істейді,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t01_small_none,1,14
+T0386,A,A_kz_t01_small_none,read_text,Мұнда не жазылған?,kz,Дәріхана тәулік бойы жұмыс істейді,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t01_small_none,1,13
+T0387,A,A_kz_t02_small_none,read_text,Мұнда не жазылған?,kz,Тек шығу үшін,,,none,offline,False,,,tesseract,,,,,A_kz_t02_small_none,3,84
+T0388,A,A_kz_t02_small_none,read_text,Мұнда не жазылған?,kz,Тек шығу үшін,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_kz_t02_small_none,3,85
+T0389,A,A_kz_t03_small_none,read_text,Мұнда не жазылған?,kz,"Абайлаңыз, еден тайғақ",,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t03_small_none,2,18
+T0390,A,A_kz_t03_small_none,read_text,Мұнда не жазылған?,kz,"Абайлаңыз, еден тайғақ",,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t03_small_none,2,19
+T0391,A,A_kz_t04_small_none,read_text,Мұнда не жазылған?,kz,Темекі шегуге тыйым салынады,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t04_small_none,3,114
+T0392,A,A_kz_t04_small_none,read_text,Мұнда не жазылған?,kz,Темекі шегуге тыйым салынады,,,none,offline,False,,,easyocr,,,,,A_kz_t04_small_none,3,113
+T0393,A,A_kz_t05_small_none,read_text,Мұнда не жазылған?,kz,Автобус аялдамасы,,,none,offline,False,,,tesseract,,,,,A_kz_t05_small_none,3,11
+T0394,A,A_kz_t05_small_none,read_text,Мұнда не жазылған?,kz,Автобус аялдамасы,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t05_small_none,3,10
+T0395,A,A_kz_t06_small_none,read_text,Мұнда не жазылған?,kz,Есікті итеріңіз,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t06_small_none,2,146
+T0396,A,A_kz_t06_small_none,read_text,Мұнда не жазылған?,kz,Есікті итеріңіз,,,none,offline,False,,,easyocr,,,,,A_kz_t06_small_none,2,145
+T0397,A,A_kz_t07_small_none,read_text,Мұнда не жазылған?,kz,Тек қызметкерлерге арналған,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t07_small_none,2,97
+T0398,A,A_kz_t07_small_none,read_text,Мұнда не жазылған?,kz,Тек қызметкерлерге арналған,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t07_small_none,2,96
+T0399,A,A_kz_t08_small_none,read_text,Мұнда не жазылған?,kz,Лифт жұмыс істемейді,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_kz_t08_small_none,2,69
+T0400,A,A_kz_t08_small_none,read_text,Мұнда не жазылған?,kz,Лифт жұмыс істемейді,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_kz_t08_small_none,2,70
+T0401,A,A_kz_t03_small_blur,read_text,Мұнда не жазылған?,kz,"Абайлаңыз, еден тайғақ",,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_kz_t03_small_blur,2,177
+T0402,A,A_kz_t03_small_blur,read_text,Мұнда не жазылған?,kz,"Абайлаңыз, еден тайғақ",,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t03_small_blur,2,176
+T0403,A,A_kz_t04_small_blur,read_text,Мұнда не жазылған?,kz,Темекі шегуге тыйым салынады,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t04_small_blur,2,200
+T0404,A,A_kz_t04_small_blur,read_text,Мұнда не жазылған?,kz,Темекі шегуге тыйым салынады,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t04_small_blur,2,199
+T0405,A,A_kz_t05_small_blur,read_text,Мұнда не жазылған?,kz,Автобус аялдамасы,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t05_small_blur,2,117
+T0406,A,A_kz_t05_small_blur,read_text,Мұнда не жазылған?,kz,Автобус аялдамасы,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t05_small_blur,2,118
+T0407,A,A_kz_t06_small_blur,read_text,Мұнда не жазылған?,kz,Есікті итеріңіз,,,none,offline,False,,,tesseract,,,,,A_kz_t06_small_blur,2,63
+T0408,A,A_kz_t06_small_blur,read_text,Мұнда не жазылған?,kz,Есікті итеріңіз,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t06_small_blur,2,62
+T0409,A,A_kz_t07_small_blur,read_text,Мұнда не жазылған?,kz,Тек қызметкерлерге арналған,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_kz_t07_small_blur,2,54
+T0410,A,A_kz_t07_small_blur,read_text,Мұнда не жазылған?,kz,Тек қызметкерлерге арналған,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t07_small_blur,2,53
+T0411,A,A_kz_t08_small_blur,read_text,Мұнда не жазылған?,kz,Лифт жұмыс істемейді,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t08_small_blur,2,205
+T0412,A,A_kz_t08_small_blur,read_text,Мұнда не жазылған?,kz,Лифт жұмыс істемейді,,,none,offline,False,,,easyocr,,,,,A_kz_t08_small_blur,2,206
+T0413,A,A_kz_t09_small_blur,read_text,Мұнда не жазылған?,kz,Көк шай 450 тг,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_kz_t09_small_blur,3,173
+T0414,A,A_kz_t09_small_blur,read_text,Мұнда не жазылған?,kz,Көк шай 450 тг,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t09_small_blur,3,174
+T0415,A,A_kz_t10_small_blur,read_text,Мұнда не жазылған?,kz,Тауық еті қосылған кеспе,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t10_small_blur,1,198
+T0416,A,A_kz_t10_small_blur,read_text,Мұнда не жазылған?,kz,Тауық еті қосылған кеспе,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t10_small_blur,1,199
+T0417,A,A_kz_t05_small_dark,read_text,Мұнда не жазылған?,kz,Автобус аялдамасы,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t05_small_dark,1,19
+T0418,A,A_kz_t05_small_dark,read_text,Мұнда не жазылған?,kz,Автобус аялдамасы,,,none,offline,False,,,easyocr,,,,,A_kz_t05_small_dark,1,20
+T0419,A,A_kz_t06_small_dark,read_text,Мұнда не жазылған?,kz,Есікті итеріңіз,,,none,offline,False,,,tesseract,,,,,A_kz_t06_small_dark,2,85
+T0420,A,A_kz_t06_small_dark,read_text,Мұнда не жазылған?,kz,Есікті итеріңіз,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_kz_t06_small_dark,2,84
+T0421,A,A_kz_t07_small_dark,read_text,Мұнда не жазылған?,kz,Тек қызметкерлерге арналған,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_kz_t07_small_dark,3,56
+T0422,A,A_kz_t07_small_dark,read_text,Мұнда не жазылған?,kz,Тек қызметкерлерге арналған,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t07_small_dark,3,55
+T0423,A,A_kz_t08_small_dark,read_text,Мұнда не жазылған?,kz,Лифт жұмыс істемейді,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t08_small_dark,2,78
+T0424,A,A_kz_t08_small_dark,read_text,Мұнда не жазылған?,kz,Лифт жұмыс істемейді,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_kz_t08_small_dark,2,79
+T0425,A,A_kz_t09_small_dark,read_text,Мұнда не жазылған?,kz,Көк шай 450 тг,,,none,offline,False,,,tesseract,,,,,A_kz_t09_small_dark,2,195
+T0426,A,A_kz_t09_small_dark,read_text,Мұнда не жазылған?,kz,Көк шай 450 тг,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t09_small_dark,2,194
+T0427,A,A_kz_t10_small_dark,read_text,Мұнда не жазылған?,kz,Тауық еті қосылған кеспе,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t10_small_dark,1,179
+T0428,A,A_kz_t10_small_dark,read_text,Мұнда не жазылған?,kz,Тауық еті қосылған кеспе,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_kz_t10_small_dark,1,180
+T0429,A,A_kz_t11_small_dark,read_text,Мұнда не жазылған?,kz,Таңғы ас сағат 11:00-ге дейін,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t11_small_dark,2,233
+T0430,A,A_kz_t11_small_dark,read_text,Мұнда не жазылған?,kz,Таңғы ас сағат 11:00-ге дейін,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_kz_t11_small_dark,2,234
+T0431,A,A_kz_t12_small_dark,read_text,Мұнда не жазылған?,kz,Күннің кофесі,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_kz_t12_small_dark,1,181
+T0432,A,A_kz_t12_small_dark,read_text,Мұнда не жазылған?,kz,Күннің кофесі,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t12_small_dark,1,182
+T0433,A,A_kz_t07_small_tilt,read_text,Мұнда не жазылған?,kz,Тек қызметкерлерге арналған,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t07_small_tilt,4,197
+T0434,A,A_kz_t07_small_tilt,read_text,Мұнда не жазылған?,kz,Тек қызметкерлерге арналған,,,none,offline,False,,,easyocr,,,,,A_kz_t07_small_tilt,4,196
+T0435,A,A_kz_t08_small_tilt,read_text,Мұнда не жазылған?,kz,Лифт жұмыс істемейді,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_kz_t08_small_tilt,1,205
+T0436,A,A_kz_t08_small_tilt,read_text,Мұнда не жазылған?,kz,Лифт жұмыс істемейді,,,none,offline,False,,,easyocr,,,,,A_kz_t08_small_tilt,1,204
+T0437,A,A_kz_t09_small_tilt,read_text,Мұнда не жазылған?,kz,Көк шай 450 тг,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_kz_t09_small_tilt,1,22
+T0438,A,A_kz_t09_small_tilt,read_text,Мұнда не жазылған?,kz,Көк шай 450 тг,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_kz_t09_small_tilt,1,21
+T0439,A,A_kz_t10_small_tilt,read_text,Мұнда не жазылған?,kz,Тауық еті қосылған кеспе,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t10_small_tilt,4,129
+T0440,A,A_kz_t10_small_tilt,read_text,Мұнда не жазылған?,kz,Тауық еті қосылған кеспе,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t10_small_tilt,4,130
+T0441,A,A_kz_t11_small_tilt,read_text,Мұнда не жазылған?,kz,Таңғы ас сағат 11:00-ге дейін,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t11_small_tilt,1,104
+T0442,A,A_kz_t11_small_tilt,read_text,Мұнда не жазылған?,kz,Таңғы ас сағат 11:00-ге дейін,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_kz_t11_small_tilt,1,103
+T0443,A,A_kz_t12_small_tilt,read_text,Мұнда не жазылған?,kz,Күннің кофесі,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t12_small_tilt,2,160
+T0444,A,A_kz_t12_small_tilt,read_text,Мұнда не жазылған?,kz,Күннің кофесі,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t12_small_tilt,2,159
+T0445,A,A_kz_t13_small_tilt,read_text,Мұнда не жазылған?,kz,Балмұздақ қосылған алма бәліші,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_kz_t13_small_tilt,4,88
+T0446,A,A_kz_t13_small_tilt,read_text,Мұнда не жазылған?,kz,Балмұздақ қосылған алма бәліші,,,none,offline,False,,,easyocr,,,,,A_kz_t13_small_tilt,4,89
+T0447,A,A_kz_t14_small_tilt,read_text,Мұнда не жазылған?,kz,Түскі ас кешені 2500 тг,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t14_small_tilt,1,110
+T0448,A,A_kz_t14_small_tilt,read_text,Мұнда не жазылған?,kz,Түскі ас кешені 2500 тг,,,none,offline,False,,,easyocr,,,,,A_kz_t14_small_tilt,1,109
+T0449,A,A_kz_t09_medium_none,read_text,Мұнда не жазылған?,kz,Көк шай 450 тг,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t09_medium_none,3,155
+T0450,A,A_kz_t09_medium_none,read_text,Мұнда не жазылған?,kz,Көк шай 450 тг,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t09_medium_none,3,154
+T0451,A,A_kz_t10_medium_none,read_text,Мұнда не жазылған?,kz,Тауық еті қосылған кеспе,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t10_medium_none,1,96
+T0452,A,A_kz_t10_medium_none,read_text,Мұнда не жазылған?,kz,Тауық еті қосылған кеспе,,,none,offline,False,,,easyocr,,,,,A_kz_t10_medium_none,1,95
+T0453,A,A_kz_t11_medium_none,read_text,Мұнда не жазылған?,kz,Таңғы ас сағат 11:00-ге дейін,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t11_medium_none,3,177
+T0454,A,A_kz_t11_medium_none,read_text,Мұнда не жазылған?,kz,Таңғы ас сағат 11:00-ге дейін,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_kz_t11_medium_none,3,178
+T0455,A,A_kz_t12_medium_none,read_text,Мұнда не жазылған?,kz,Күннің кофесі,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t12_medium_none,4,114
+T0456,A,A_kz_t12_medium_none,read_text,Мұнда не жазылған?,kz,Күннің кофесі,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t12_medium_none,4,115
+T0457,A,A_kz_t13_medium_none,read_text,Мұнда не жазылған?,kz,Балмұздақ қосылған алма бәліші,,,none,offline,False,,,tesseract,,,,,A_kz_t13_medium_none,4,13
+T0458,A,A_kz_t13_medium_none,read_text,Мұнда не жазылған?,kz,Балмұздақ қосылған алма бәліші,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t13_medium_none,4,14
+T0459,A,A_kz_t14_medium_none,read_text,Мұнда не жазылған?,kz,Түскі ас кешені 2500 тг,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t14_medium_none,1,121
+T0460,A,A_kz_t14_medium_none,read_text,Мұнда не жазылған?,kz,Түскі ас кешені 2500 тг,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t14_medium_none,1,120
+T0461,A,A_kz_t15_medium_none,read_text,Мұнда не жазылған?,kz,"Сүт, майлылығы 2,5%, 1 литр",,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t15_medium_none,2,178
+T0462,A,A_kz_t15_medium_none,read_text,Мұнда не жазылған?,kz,"Сүт, майлылығы 2,5%, 1 литр",,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_kz_t15_medium_none,2,179
+T0463,A,A_kz_t16_medium_none,read_text,Мұнда не жазылған?,kz,Жарамдылық мерзімі 12.03.2027 дейін,,,none,offline,False,,,tesseract,,,,,A_kz_t16_medium_none,4,11
+T0464,A,A_kz_t16_medium_none,read_text,Мұнда не жазылған?,kz,Жарамдылық мерзімі 12.03.2027 дейін,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t16_medium_none,4,12
+T0465,A,A_kz_t11_medium_blur,read_text,Мұнда не жазылған?,kz,Таңғы ас сағат 11:00-ге дейін,,,none,offline,False,,,tesseract,,,,,A_kz_t11_medium_blur,4,152
+T0466,A,A_kz_t11_medium_blur,read_text,Мұнда не жазылған?,kz,Таңғы ас сағат 11:00-ге дейін,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_kz_t11_medium_blur,4,153
+T0467,A,A_kz_t12_medium_blur,read_text,Мұнда не жазылған?,kz,Күннің кофесі,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t12_medium_blur,4,148
+T0468,A,A_kz_t12_medium_blur,read_text,Мұнда не жазылған?,kz,Күннің кофесі,,,none,offline,False,,,easyocr,,,,,A_kz_t12_medium_blur,4,147
+T0469,A,A_kz_t13_medium_blur,read_text,Мұнда не жазылған?,kz,Балмұздақ қосылған алма бәліші,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t13_medium_blur,1,131
+T0470,A,A_kz_t13_medium_blur,read_text,Мұнда не жазылған?,kz,Балмұздақ қосылған алма бәліші,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_kz_t13_medium_blur,1,132
+T0471,A,A_kz_t14_medium_blur,read_text,Мұнда не жазылған?,kz,Түскі ас кешені 2500 тг,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t14_medium_blur,2,223
+T0472,A,A_kz_t14_medium_blur,read_text,Мұнда не жазылған?,kz,Түскі ас кешені 2500 тг,,,none,offline,False,,,easyocr,,,,,A_kz_t14_medium_blur,2,222
+T0473,A,A_kz_t15_medium_blur,read_text,Мұнда не жазылған?,kz,"Сүт, майлылығы 2,5%, 1 литр",,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t15_medium_blur,4,199
+T0474,A,A_kz_t15_medium_blur,read_text,Мұнда не жазылған?,kz,"Сүт, майлылығы 2,5%, 1 литр",,,none,offline,False,,,easyocr,,,,,A_kz_t15_medium_blur,4,198
+T0475,A,A_kz_t16_medium_blur,read_text,Мұнда не жазылған?,kz,Жарамдылық мерзімі 12.03.2027 дейін,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t16_medium_blur,4,108
+T0476,A,A_kz_t16_medium_blur,read_text,Мұнда не жазылған?,kz,Жарамдылық мерзімі 12.03.2027 дейін,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_kz_t16_medium_blur,4,109
+T0477,A,A_kz_t17_medium_blur,read_text,Мұнда не жазылған?,kz,Тоңазытқышта сақтаңыз,,,none,offline,False,,,tesseract,,,,,A_kz_t17_medium_blur,2,87
+T0478,A,A_kz_t17_medium_blur,read_text,Мұнда не жазылған?,kz,Тоңазытқышта сақтаңыз,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t17_medium_blur,2,86
+T0479,A,A_kz_t18_medium_blur,read_text,Мұнда не жазылған?,kz,Қолданар алдында сілкіңіз,,,none,offline,False,,,tesseract,,,,,A_kz_t18_medium_blur,2,12
+T0480,A,A_kz_t18_medium_blur,read_text,Мұнда не жазылған?,kz,Қолданар алдында сілкіңіз,,,none,offline,False,,,easyocr,,,,,A_kz_t18_medium_blur,2,11
+T0481,A,A_kz_t13_medium_dark,read_text,Мұнда не жазылған?,kz,Балмұздақ қосылған алма бәліші,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_kz_t13_medium_dark,1,170
+T0482,A,A_kz_t13_medium_dark,read_text,Мұнда не жазылған?,kz,Балмұздақ қосылған алма бәліші,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_kz_t13_medium_dark,1,171
+T0483,A,A_kz_t14_medium_dark,read_text,Мұнда не жазылған?,kz,Түскі ас кешені 2500 тг,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t14_medium_dark,2,210
+T0484,A,A_kz_t14_medium_dark,read_text,Мұнда не жазылған?,kz,Түскі ас кешені 2500 тг,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t14_medium_dark,2,211
+T0485,A,A_kz_t15_medium_dark,read_text,Мұнда не жазылған?,kz,"Сүт, майлылығы 2,5%, 1 литр",,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t15_medium_dark,4,161
+T0486,A,A_kz_t15_medium_dark,read_text,Мұнда не жазылған?,kz,"Сүт, майлылығы 2,5%, 1 литр",,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t15_medium_dark,4,162
+T0487,A,A_kz_t16_medium_dark,read_text,Мұнда не жазылған?,kz,Жарамдылық мерзімі 12.03.2027 дейін,,,none,offline,False,,,tesseract,,,,,A_kz_t16_medium_dark,2,217
+T0488,A,A_kz_t16_medium_dark,read_text,Мұнда не жазылған?,kz,Жарамдылық мерзімі 12.03.2027 дейін,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t16_medium_dark,2,216
+T0489,A,A_kz_t17_medium_dark,read_text,Мұнда не жазылған?,kz,Тоңазытқышта сақтаңыз,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t17_medium_dark,1,108
+T0490,A,A_kz_t17_medium_dark,read_text,Мұнда не жазылған?,kz,Тоңазытқышта сақтаңыз,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t17_medium_dark,1,107
+T0491,A,A_kz_t18_medium_dark,read_text,Мұнда не жазылған?,kz,Қолданар алдында сілкіңіз,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_kz_t18_medium_dark,3,126
+T0492,A,A_kz_t18_medium_dark,read_text,Мұнда не жазылған?,kz,Қолданар алдында сілкіңіз,,,none,offline,False,,,easyocr,,,,,A_kz_t18_medium_dark,3,127
+T0493,A,A_kz_t19_medium_dark,read_text,Мұнда не жазылған?,kz,Құрғақ жерде сақтаңыз,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_kz_t19_medium_dark,1,54
+T0494,A,A_kz_t19_medium_dark,read_text,Мұнда не жазылған?,kz,Құрғақ жерде сақтаңыз,,,none,offline,False,,,easyocr,,,,,A_kz_t19_medium_dark,1,53
+T0495,A,A_kz_t20_medium_dark,read_text,Мұнда не жазылған?,kz,"Жиһаз дүкені, екінші қабат",,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t20_medium_dark,2,10
+T0496,A,A_kz_t20_medium_dark,read_text,Мұнда не жазылған?,kz,"Жиһаз дүкені, екінші қабат",,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t20_medium_dark,2,9
+T0497,A,A_kz_t15_medium_tilt,read_text,Мұнда не жазылған?,kz,"Сүт, майлылығы 2,5%, 1 литр",,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t15_medium_tilt,4,61
+T0498,A,A_kz_t15_medium_tilt,read_text,Мұнда не жазылған?,kz,"Сүт, майлылығы 2,5%, 1 литр",,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t15_medium_tilt,4,60
+T0499,A,A_kz_t16_medium_tilt,read_text,Мұнда не жазылған?,kz,Жарамдылық мерзімі 12.03.2027 дейін,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t16_medium_tilt,1,88
+T0500,A,A_kz_t16_medium_tilt,read_text,Мұнда не жазылған?,kz,Жарамдылық мерзімі 12.03.2027 дейін,,,none,offline,False,,,easyocr,,,,,A_kz_t16_medium_tilt,1,89
+T0501,A,A_kz_t17_medium_tilt,read_text,Мұнда не жазылған?,kz,Тоңазытқышта сақтаңыз,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t17_medium_tilt,4,125
+T0502,A,A_kz_t17_medium_tilt,read_text,Мұнда не жазылған?,kz,Тоңазытқышта сақтаңыз,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t17_medium_tilt,4,126
+T0503,A,A_kz_t18_medium_tilt,read_text,Мұнда не жазылған?,kz,Қолданар алдында сілкіңіз,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_kz_t18_medium_tilt,1,200
+T0504,A,A_kz_t18_medium_tilt,read_text,Мұнда не жазылған?,kz,Қолданар алдында сілкіңіз,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t18_medium_tilt,1,201
+T0505,A,A_kz_t19_medium_tilt,read_text,Мұнда не жазылған?,kz,Құрғақ жерде сақтаңыз,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t19_medium_tilt,3,231
+T0506,A,A_kz_t19_medium_tilt,read_text,Мұнда не жазылған?,kz,Құрғақ жерде сақтаңыз,,,none,offline,False,,,easyocr,,,,,A_kz_t19_medium_tilt,3,230
+T0507,A,A_kz_t20_medium_tilt,read_text,Мұнда не жазылған?,kz,"Жиһаз дүкені, екінші қабат",,,none,offline,False,,,tesseract,,,,,A_kz_t20_medium_tilt,2,123
+T0508,A,A_kz_t20_medium_tilt,read_text,Мұнда не жазылған?,kz,"Жиһаз дүкені, екінші қабат",,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_kz_t20_medium_tilt,2,122
+T0509,A,A_kz_t21_medium_tilt,read_text,Мұнда не жазылған?,kz,Жиналыс жұмаға ауыстырылды,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t21_medium_tilt,1,175
+T0510,A,A_kz_t21_medium_tilt,read_text,Мұнда не жазылған?,kz,Жиналыс жұмаға ауыстырылды,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t21_medium_tilt,1,174
+T0511,A,A_kz_t22_medium_tilt,read_text,Мұнда не жазылған?,kz,Кітапхана сағат 18:00-де жабылады,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_kz_t22_medium_tilt,4,139
+T0512,A,A_kz_t22_medium_tilt,read_text,Мұнда не жазылған?,kz,Кітапхана сағат 18:00-де жабылады,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t22_medium_tilt,4,140
+T0513,A,A_kz_t17_large_none,read_text,Мұнда не жазылған?,kz,Тоңазытқышта сақтаңыз,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t17_large_none,4,174
+T0514,A,A_kz_t17_large_none,read_text,Мұнда не жазылған?,kz,Тоңазытқышта сақтаңыз,,,none,offline,False,,,easyocr,,,,,A_kz_t17_large_none,4,175
+T0515,A,A_kz_t18_large_none,read_text,Мұнда не жазылған?,kz,Қолданар алдында сілкіңіз,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t18_large_none,4,239
+T0516,A,A_kz_t18_large_none,read_text,Мұнда не жазылған?,kz,Қолданар алдында сілкіңіз,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_kz_t18_large_none,4,238
+T0517,A,A_kz_t19_large_none,read_text,Мұнда не жазылған?,kz,Құрғақ жерде сақтаңыз,,,none,offline,False,,,tesseract,,,,,A_kz_t19_large_none,3,153
+T0518,A,A_kz_t19_large_none,read_text,Мұнда не жазылған?,kz,Құрғақ жерде сақтаңыз,,,none,offline,False,,,easyocr,,,,,A_kz_t19_large_none,3,152
+T0519,A,A_kz_t20_large_none,read_text,Мұнда не жазылған?,kz,"Жиһаз дүкені, екінші қабат",,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t20_large_none,4,208
+T0520,A,A_kz_t20_large_none,read_text,Мұнда не жазылған?,kz,"Жиһаз дүкені, екінші қабат",,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t20_large_none,4,209
+T0521,A,A_kz_t21_large_none,read_text,Мұнда не жазылған?,kz,Жиналыс жұмаға ауыстырылды,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t21_large_none,3,186
+T0522,A,A_kz_t21_large_none,read_text,Мұнда не жазылған?,kz,Жиналыс жұмаға ауыстырылды,,,none,offline,False,,,easyocr,,,,,A_kz_t21_large_none,3,187
+T0523,A,A_kz_t22_large_none,read_text,Мұнда не жазылған?,kz,Кітапхана сағат 18:00-де жабылады,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t22_large_none,4,30
+T0524,A,A_kz_t22_large_none,read_text,Мұнда не жазылған?,kz,Кітапхана сағат 18:00-де жабылады,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_kz_t22_large_none,4,29
+T0525,A,A_kz_t23_large_none,read_text,Мұнда не жазылған?,kz,Кітаптарды дүйсенбіге дейін қайтарыңыз,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t23_large_none,2,144
+T0526,A,A_kz_t23_large_none,read_text,Мұнда не жазылған?,kz,Кітаптарды дүйсенбіге дейін қайтарыңыз,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t23_large_none,2,143
+T0527,A,A_kz_t24_large_none,read_text,Мұнда не жазылған?,kz,Wi-Fi құпиясөзі әкімшіде,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t24_large_none,4,213
+T0528,A,A_kz_t24_large_none,read_text,Мұнда не жазылған?,kz,Wi-Fi құпиясөзі әкімшіде,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t24_large_none,4,212
+T0529,A,A_kz_t19_large_blur,read_text,Мұнда не жазылған?,kz,Құрғақ жерде сақтаңыз,,,none,offline,False,,,tesseract,,,,,A_kz_t19_large_blur,1,213
+T0530,A,A_kz_t19_large_blur,read_text,Мұнда не жазылған?,kz,Құрғақ жерде сақтаңыз,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t19_large_blur,1,212
+T0531,A,A_kz_t20_large_blur,read_text,Мұнда не жазылған?,kz,"Жиһаз дүкені, екінші қабат",,,none,offline,False,,,tesseract,,,,,A_kz_t20_large_blur,1,106
+T0532,A,A_kz_t20_large_blur,read_text,Мұнда не жазылған?,kz,"Жиһаз дүкені, екінші қабат",,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t20_large_blur,1,105
+T0533,A,A_kz_t21_large_blur,read_text,Мұнда не жазылған?,kz,Жиналыс жұмаға ауыстырылды,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t21_large_blur,1,57
+T0534,A,A_kz_t21_large_blur,read_text,Мұнда не жазылған?,kz,Жиналыс жұмаға ауыстырылды,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t21_large_blur,1,58
+T0535,A,A_kz_t22_large_blur,read_text,Мұнда не жазылған?,kz,Кітапхана сағат 18:00-де жабылады,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t22_large_blur,1,183
+T0536,A,A_kz_t22_large_blur,read_text,Мұнда не жазылған?,kz,Кітапхана сағат 18:00-де жабылады,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t22_large_blur,1,184
+T0537,A,A_kz_t23_large_blur,read_text,Мұнда не жазылған?,kz,Кітаптарды дүйсенбіге дейін қайтарыңыз,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t23_large_blur,2,64
+T0538,A,A_kz_t23_large_blur,read_text,Мұнда не жазылған?,kz,Кітаптарды дүйсенбіге дейін қайтарыңыз,,,none,offline,False,,,easyocr,,,,,A_kz_t23_large_blur,2,65
+T0539,A,A_kz_t24_large_blur,read_text,Мұнда не жазылған?,kz,Wi-Fi құпиясөзі әкімшіде,,,none,offline,False,,,tesseract,,,,,A_kz_t24_large_blur,1,202
+T0540,A,A_kz_t24_large_blur,read_text,Мұнда не жазылған?,kz,Wi-Fi құпиясөзі әкімшіде,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t24_large_blur,1,203
+T0541,A,A_kz_t01_large_blur,read_text,Мұнда не жазылған?,kz,Дәріхана тәулік бойы жұмыс істейді,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_kz_t01_large_blur,1,246
+T0542,A,A_kz_t01_large_blur,read_text,Мұнда не жазылған?,kz,Дәріхана тәулік бойы жұмыс істейді,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t01_large_blur,1,247
+T0543,A,A_kz_t02_large_blur,read_text,Мұнда не жазылған?,kz,Тек шығу үшін,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_kz_t02_large_blur,3,33
+T0544,A,A_kz_t02_large_blur,read_text,Мұнда не жазылған?,kz,Тек шығу үшін,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t02_large_blur,3,32
+T0545,A,A_kz_t21_large_dark,read_text,Мұнда не жазылған?,kz,Жиналыс жұмаға ауыстырылды,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_kz_t21_large_dark,1,17
+T0546,A,A_kz_t21_large_dark,read_text,Мұнда не жазылған?,kz,Жиналыс жұмаға ауыстырылды,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t21_large_dark,1,18
+T0547,A,A_kz_t22_large_dark,read_text,Мұнда не жазылған?,kz,Кітапхана сағат 18:00-де жабылады,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t22_large_dark,2,213
+T0548,A,A_kz_t22_large_dark,read_text,Мұнда не жазылған?,kz,Кітапхана сағат 18:00-де жабылады,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t22_large_dark,2,212
+T0549,A,A_kz_t23_large_dark,read_text,Мұнда не жазылған?,kz,Кітаптарды дүйсенбіге дейін қайтарыңыз,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_kz_t23_large_dark,2,38
+T0550,A,A_kz_t23_large_dark,read_text,Мұнда не жазылған?,kz,Кітаптарды дүйсенбіге дейін қайтарыңыз,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_kz_t23_large_dark,2,39
+T0551,A,A_kz_t24_large_dark,read_text,Мұнда не жазылған?,kz,Wi-Fi құпиясөзі әкімшіде,,,none,offline,False,,,tesseract,,,,,A_kz_t24_large_dark,3,137
+T0552,A,A_kz_t24_large_dark,read_text,Мұнда не жазылған?,kz,Wi-Fi құпиясөзі әкімшіде,,,none,offline,False,,,easyocr,,,,,A_kz_t24_large_dark,3,136
+T0553,A,A_kz_t01_large_dark,read_text,Мұнда не жазылған?,kz,Дәріхана тәулік бойы жұмыс істейді,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_kz_t01_large_dark,3,232
+T0554,A,A_kz_t01_large_dark,read_text,Мұнда не жазылған?,kz,Дәріхана тәулік бойы жұмыс істейді,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t01_large_dark,3,233
+T0555,A,A_kz_t02_large_dark,read_text,Мұнда не жазылған?,kz,Тек шығу үшін,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_kz_t02_large_dark,2,138
+T0556,A,A_kz_t02_large_dark,read_text,Мұнда не жазылған?,kz,Тек шығу үшін,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t02_large_dark,2,139
+T0557,A,A_kz_t03_large_dark,read_text,Мұнда не жазылған?,kz,"Абайлаңыз, еден тайғақ",,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t03_large_dark,2,31
+T0558,A,A_kz_t03_large_dark,read_text,Мұнда не жазылған?,kz,"Абайлаңыз, еден тайғақ",,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t03_large_dark,2,32
+T0559,A,A_kz_t04_large_dark,read_text,Мұнда не жазылған?,kz,Темекі шегуге тыйым салынады,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_kz_t04_large_dark,1,197
+T0560,A,A_kz_t04_large_dark,read_text,Мұнда не жазылған?,kz,Темекі шегуге тыйым салынады,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t04_large_dark,1,196
+T0561,A,A_kz_t23_large_tilt,read_text,Мұнда не жазылған?,kz,Кітаптарды дүйсенбіге дейін қайтарыңыз,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t23_large_tilt,2,2
+T0562,A,A_kz_t23_large_tilt,read_text,Мұнда не жазылған?,kz,Кітаптарды дүйсенбіге дейін қайтарыңыз,,,none,offline,False,,,easyocr,,,,,A_kz_t23_large_tilt,2,1
+T0563,A,A_kz_t24_large_tilt,read_text,Мұнда не жазылған?,kz,Wi-Fi құпиясөзі әкімшіде,,,none,offline,False,,,tesseract,,,,,A_kz_t24_large_tilt,1,33
+T0564,A,A_kz_t24_large_tilt,read_text,Мұнда не жазылған?,kz,Wi-Fi құпиясөзі әкімшіде,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t24_large_tilt,1,32
+T0565,A,A_kz_t01_large_tilt,read_text,Мұнда не жазылған?,kz,Дәріхана тәулік бойы жұмыс істейді,,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_kz_t01_large_tilt,4,173
+T0566,A,A_kz_t01_large_tilt,read_text,Мұнда не жазылған?,kz,Дәріхана тәулік бойы жұмыс істейді,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t01_large_tilt,4,172
+T0567,A,A_kz_t02_large_tilt,read_text,Мұнда не жазылған?,kz,Тек шығу үшін,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t02_large_tilt,4,27
+T0568,A,A_kz_t02_large_tilt,read_text,Мұнда не жазылған?,kz,Тек шығу үшін,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t02_large_tilt,4,28
+T0569,A,A_kz_t03_large_tilt,read_text,Мұнда не жазылған?,kz,"Абайлаңыз, еден тайғақ",,,none,online,False,,qwen2.5vl:3b,tesseract,,,,,A_kz_t03_large_tilt,1,156
+T0570,A,A_kz_t03_large_tilt,read_text,Мұнда не жазылған?,kz,"Абайлаңыз, еден тайғақ",,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t03_large_tilt,1,155
+T0571,A,A_kz_t04_large_tilt,read_text,Мұнда не жазылған?,kz,Темекі шегуге тыйым салынады,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t04_large_tilt,1,44
+T0572,A,A_kz_t04_large_tilt,read_text,Мұнда не жазылған?,kz,Темекі шегуге тыйым салынады,,,none,online,False,,qwen2.5vl:3b,easyocr,,,,,A_kz_t04_large_tilt,1,45
+T0573,A,A_kz_t05_large_tilt,read_text,Мұнда не жазылған?,kz,Автобус аялдамасы,,,none,offline,False,,,tesseract,,,,,A_kz_t05_large_tilt,1,143
+T0574,A,A_kz_t05_large_tilt,read_text,Мұнда не жазылған?,kz,Автобус аялдамасы,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t05_large_tilt,1,144
+T0575,A,A_kz_t06_large_tilt,read_text,Мұнда не жазылған?,kz,Есікті итеріңіз,,,none,online,False,,qwen2.5vl:7b,tesseract,,,,,A_kz_t06_large_tilt,2,135
+T0576,A,A_kz_t06_large_tilt,read_text,Мұнда не жазылған?,kz,Есікті итеріңіз,,,none,online,False,,qwen2.5vl:7b,easyocr,,,,,A_kz_t06_large_tilt,2,134
+T0577,B,B_000000000285,what_is,Что передо мной?,ru,bear,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000000285,4,186
+T0578,B,B_000000000285,count,Сколько их?,ru,1,T0577,P001,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000000285,4,188
+T0579,B,B_000000000285,count,Сколько их?,ru,1,T0577,P001,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000000285,4,187
+T0580,B,B_000000012667,what_is,What is in front of me?,en,banana,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000012667,1,167
+T0581,B,B_000000012667,count,How many are there?,en,1,T0580,P002,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000012667,1,169
+T0582,B,B_000000012667,count,How many are there?,en,1,T0580,P002,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000012667,1,168
+T0583,B,B_000000015272,what_is,Что передо мной?,ru,traffic light,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000015272,1,50
+T0584,B,B_000000015272,purpose,Для чего это используют?,ru,traffic light,T0583,P003,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000015272,1,52
+T0585,B,B_000000015272,purpose,Для чего это используют?,ru,traffic light,T0583,P003,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000015272,1,51
+T0586,B,B_000000015746,what_is,What is in front of me?,en,fire hydrant,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000015746,4,81
+T0587,B,B_000000015746,count,How many are there?,en,1,T0586,P004,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000015746,4,82
+T0588,B,B_000000015746,count,How many are there?,en,1,T0586,P004,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000015746,4,83
+T0589,B,B_000000020247,what_is,Что передо мной?,ru,bear,,,none,online,True,10,qwen2.5vl:3b,,babble,T0589.wav,Milena,948.0,B_000000020247,4,179
+T0590,B,B_000000020247,count,Сколько их?,ru,2,T0589,P005,with_history,online,True,10,qwen2.5vl:3b,,babble,T0590.wav,Milena,728.0,B_000000020247,4,181
+T0591,B,B_000000020247,count,Сколько их?,ru,2,T0589,P005,no_history,online,True,10,qwen2.5vl:3b,,babble,T0591.wav,Milena,728.0,B_000000020247,4,180
+T0592,B,B_000000022589,what_is,What is in front of me?,en,sheep,,,none,online,True,clean,qwen2.5vl:7b,,babble,T0592.wav,Samantha,1198.0,B_000000022589,2,226
+T0593,B,B_000000022589,count,How many are there?,en,2,T0592,P006,with_history,online,True,clean,qwen2.5vl:7b,,babble,T0593.wav,Daniel,1050.0,B_000000022589,2,227
+T0594,B,B_000000022589,count,How many are there?,en,2,T0592,P006,no_history,online,True,clean,qwen2.5vl:7b,,babble,T0594.wav,Samantha,972.0,B_000000022589,2,228
+T0595,B,B_000000023666,what_is,Что передо мной?,ru,toilet,,,none,online,True,20,qwen2.5vl:7b,,babble,T0595.wav,Milena,948.0,B_000000023666,1,145
+T0596,B,B_000000023666,purpose,Для чего это используют?,ru,toilet,T0595,P007,with_history,online,True,20,qwen2.5vl:7b,,babble,T0596.wav,Milena,1457.0,B_000000023666,1,147
+T0597,B,B_000000023666,purpose,Для чего это используют?,ru,toilet,T0595,P007,no_history,online,True,20,qwen2.5vl:7b,,babble,T0597.wav,Milena,1457.0,B_000000023666,1,146
+T0598,B,B_000000027932,what_is,What is in front of me?,en,baseball glove,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000027932,3,200
+T0599,B,B_000000027932,count,How many are there?,en,1,T0598,P008,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000027932,3,202
+T0600,B,B_000000027932,count,How many are there?,en,1,T0598,P008,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000027932,3,201
+T0601,B,B_000000030675,what_is,Что передо мной?,ru,train,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000030675,4,41
+T0602,B,B_000000030675,purpose,Для чего это используют?,ru,train,T0601,P009,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000030675,4,42
+T0603,B,B_000000030675,purpose,Для чего это используют?,ru,train,T0601,P009,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000030675,4,43
+T0604,B,B_000000034205,what_is,What is in front of me?,en,broccoli,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000034205,1,41
+T0605,B,B_000000034205,count,How many are there?,en,3,T0604,P010,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000034205,1,42
+T0606,B,B_000000034205,count,How many are there?,en,3,T0604,P010,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000034205,1,43
+T0607,B,B_000000038070,what_is,Что передо мной?,ru,toilet,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000038070,4,15
+T0608,B,B_000000038070,purpose,Для чего это используют?,ru,toilet,T0607,P011,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000038070,4,17
+T0609,B,B_000000038070,purpose,Для чего это используют?,ru,toilet,T0607,P011,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000038070,4,16
+T0610,B,B_000000050165,what_is,What is in front of me?,en,train,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000050165,4,75
+T0611,B,B_000000050165,count,How many are there?,en,1,T0610,P012,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000050165,4,77
+T0612,B,B_000000050165,count,How many are there?,en,1,T0610,P012,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000050165,4,76
+T0613,B,B_000000050844,what_is,Что передо мной?,ru,teddy bear,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000050844,2,185
+T0614,B,B_000000050844,purpose,Для чего это используют?,ru,teddy bear,T0613,P013,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000050844,2,186
+T0615,B,B_000000050844,purpose,Для чего это используют?,ru,teddy bear,T0613,P013,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000050844,2,187
+T0616,B,B_000000058655,what_is,What is in front of me?,en,clock,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000058655,4,134
+T0617,B,B_000000058655,count,How many are there?,en,1,T0616,P014,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000058655,4,135
+T0618,B,B_000000058655,count,How many are there?,en,1,T0616,P014,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000058655,4,136
+T0619,B,B_000000059920,what_is,Что передо мной?,ru,toilet,,,none,online,True,10,qwen2.5vl:7b,,street,T0619.wav,Milena,948.0,B_000000059920,2,93
+T0620,B,B_000000059920,purpose,Для чего это используют?,ru,toilet,T0619,P015,with_history,online,True,10,qwen2.5vl:7b,,street,T0620.wav,Milena,1457.0,B_000000059920,2,95
+T0621,B,B_000000059920,purpose,Для чего это используют?,ru,toilet,T0619,P015,no_history,online,True,10,qwen2.5vl:7b,,street,T0621.wav,Milena,1457.0,B_000000059920,2,94
+T0622,B,B_000000064495,what_is,What is in front of me?,en,parking meter,,,none,online,True,clean,qwen2.5vl:7b,,babble,T0622.wav,Flo (English (US)),1680.0,B_000000064495,4,203
+T0623,B,B_000000064495,count,How many are there?,en,1,T0622,P016,with_history,online,True,clean,qwen2.5vl:7b,,babble,T0623.wav,Samantha,972.0,B_000000064495,4,205
+T0624,B,B_000000064495,count,How many are there?,en,1,T0622,P016,no_history,online,True,clean,qwen2.5vl:7b,,babble,T0624.wav,Flo (English (US)),1261.0,B_000000064495,4,204
+T0625,B,B_000000064499,what_is,Что передо мной?,ru,zebra,,,none,online,True,clean,qwen2.5vl:7b,,street,T0625.wav,Milena,948.0,B_000000064499,1,115
+T0626,B,B_000000064499,count,Сколько их?,ru,2,T0625,P017,with_history,online,True,clean,qwen2.5vl:7b,,street,T0626.wav,Milena,728.0,B_000000064499,1,116
+T0627,B,B_000000064499,count,Сколько их?,ru,2,T0625,P017,no_history,online,True,clean,qwen2.5vl:7b,,street,T0627.wav,Milena,728.0,B_000000064499,1,117
+T0628,B,B_000000067896,what_is,What is in front of me?,en,clock,,,none,online,True,10,qwen2.5vl:7b,,street,T0628.wav,Daniel,1395.0,B_000000067896,3,147
+T0629,B,B_000000067896,purpose,What is it used for?,en,clock,T0628,P018,with_history,online,True,10,qwen2.5vl:7b,,street,T0629.wav,Reed (English (US)),1367.0,B_000000067896,3,148
+T0630,B,B_000000067896,purpose,What is it used for?,en,clock,T0628,P018,no_history,online,True,10,qwen2.5vl:7b,,street,T0630.wav,Flo (English (US)),1367.0,B_000000067896,3,149
+T0631,B,B_000000079188,what_is,Что передо мной?,ru,giraffe,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000079188,3,221
+T0632,B,B_000000079188,count,Сколько их?,ru,1,T0631,P019,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000079188,3,222
+T0633,B,B_000000079188,count,Сколько их?,ru,1,T0631,P019,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000079188,3,223
+T0634,B,B_000000079408,what_is,What is in front of me?,en,stop sign,,,none,online,False,,qwen2.5vl:3b,,,,,,B_000000079408,1,100
+T0635,B,B_000000079408,count,How many are there?,en,1,T0634,P020,with_history,online,False,,qwen2.5vl:3b,,,,,,B_000000079408,1,101
+T0636,B,B_000000079408,count,How many are there?,en,1,T0634,P020,no_history,online,False,,qwen2.5vl:3b,,,,,,B_000000079408,1,102
+T0637,B,B_000000079565,what_is,Что передо мной?,ru,giraffe,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000079565,1,235
+T0638,B,B_000000079565,count,Сколько их?,ru,2,T0637,P021,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000079565,1,236
+T0639,B,B_000000079565,count,Сколько их?,ru,2,T0637,P021,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000079565,1,237
+T0640,B,B_000000085576,what_is,What is in front of me?,en,toilet,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000085576,3,208
+T0641,B,B_000000085576,purpose,What is it used for?,en,toilet,T0640,P022,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000085576,3,209
+T0642,B,B_000000085576,purpose,What is it used for?,en,toilet,T0640,P022,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000085576,3,210
+T0643,B,B_000000087742,what_is,Что передо мной?,ru,vase,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000087742,3,96
+T0644,B,B_000000087742,count,Сколько их?,ru,1,T0643,P023,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000087742,3,98
+T0645,B,B_000000087742,count,Сколько их?,ru,1,T0643,P023,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000087742,3,97
+T0646,B,B_000000087875,what_is,What is in front of me?,en,fire hydrant,,,none,online,True,20,qwen2.5vl:7b,,street,T0646.wav,Daniel,1395.0,B_000000087875,1,79
+T0647,B,B_000000087875,purpose,What is it used for?,en,fire hydrant,T0646,P024,with_history,online,True,20,qwen2.5vl:7b,,street,T0647.wav,Flo (English (US)),1367.0,B_000000087875,1,80
+T0648,B,B_000000087875,purpose,What is it used for?,en,fire hydrant,T0646,P024,no_history,online,True,20,qwen2.5vl:7b,,street,T0648.wav,Samantha,1140.0,B_000000087875,1,81
+T0649,B,B_000000088265,what_is,Что передо мной?,ru,horse,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000088265,3,38
+T0650,B,B_000000088265,count,Сколько их?,ru,1,T0649,P025,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000088265,3,39
+T0651,B,B_000000088265,count,Сколько их?,ru,1,T0649,P025,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000088265,3,40
+T0652,B,B_000000089880,what_is,What is in front of me?,en,dog,,,none,online,True,clean,qwen2.5vl:3b,,street,T0652.wav,Flo (English (US)),1680.0,B_000000089880,1,229
+T0653,B,B_000000089880,count,How many are there?,en,2,T0652,P026,with_history,online,True,clean,qwen2.5vl:3b,,street,T0653.wav,Flo (English (US)),1261.0,B_000000089880,1,231
+T0654,B,B_000000089880,count,How many are there?,en,2,T0652,P026,no_history,online,True,clean,qwen2.5vl:3b,,street,T0654.wav,Flo (English (US)),1261.0,B_000000089880,1,230
+T0655,B,B_000000091921,what_is,Что передо мной?,ru,zebra,,,none,online,True,clean,qwen2.5vl:7b,,babble,T0655.wav,Milena,948.0,B_000000091921,4,62
+T0656,B,B_000000091921,count,Сколько их?,ru,2,T0655,P027,with_history,online,True,clean,qwen2.5vl:7b,,babble,T0656.wav,Milena,728.0,B_000000091921,4,63
+T0657,B,B_000000091921,count,Сколько их?,ru,2,T0655,P027,no_history,online,True,clean,qwen2.5vl:7b,,babble,T0657.wav,Milena,728.0,B_000000091921,4,64
+T0658,B,B_000000095899,what_is,What is in front of me?,en,stop sign,,,none,online,True,clean,qwen2.5vl:7b,,street,T0658.wav,Daniel,1395.0,B_000000095899,4,217
+T0659,B,B_000000095899,count,How many are there?,en,1,T0658,P028,with_history,online,True,clean,qwen2.5vl:7b,,street,T0659.wav,Reed (English (US)),1261.0,B_000000095899,4,219
+T0660,B,B_000000095899,count,How many are there?,en,1,T0658,P028,no_history,online,True,clean,qwen2.5vl:7b,,street,T0660.wav,Flo (English (US)),1261.0,B_000000095899,4,218
+T0661,B,B_000000096549,what_is,Что передо мной?,ru,airplane,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000096549,1,8
+T0662,B,B_000000096549,purpose,Для чего это используют?,ru,airplane,T0661,P029,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000096549,1,10
+T0663,B,B_000000096549,purpose,Для чего это используют?,ru,airplane,T0661,P029,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000096549,1,9
+T0664,B,B_000000098261,what_is,What is in front of me?,en,bird,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000098261,2,161
+T0665,B,B_000000098261,count,How many are there?,en,2,T0664,P030,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000098261,2,162
+T0666,B,B_000000098261,count,How many are there?,en,2,T0664,P030,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000098261,2,163
+T0667,B,B_000000104619,what_is,Что передо мной?,ru,giraffe,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000104619,3,119
+T0668,B,B_000000104619,count,Сколько их?,ru,1,T0667,P031,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000104619,3,121
+T0669,B,B_000000104619,count,Сколько их?,ru,1,T0667,P031,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000104619,3,120
+T0670,B,B_000000106281,what_is,What is in front of me?,en,train,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000106281,1,219
+T0671,B,B_000000106281,count,How many are there?,en,2,T0670,P032,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000106281,1,220
+T0672,B,B_000000106281,count,How many are there?,en,2,T0670,P032,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000106281,1,221
+T0673,B,B_000000108244,what_is,Что передо мной?,ru,cat,,,none,online,True,10,qwen2.5vl:7b,,babble,T0673.wav,Milena,948.0,B_000000108244,4,90
+T0674,B,B_000000108244,count,Сколько их?,ru,1,T0673,P033,with_history,online,True,10,qwen2.5vl:7b,,babble,T0674.wav,Milena,728.0,B_000000108244,4,92
+T0675,B,B_000000108244,count,Сколько их?,ru,1,T0673,P033,no_history,online,True,10,qwen2.5vl:7b,,babble,T0675.wav,Milena,728.0,B_000000108244,4,91
+T0676,B,B_000000108864,what_is,What is in front of me?,en,elephant,,,none,online,True,20,qwen2.5vl:7b,,babble,T0676.wav,Flo (English (US)),1680.0,B_000000108864,1,133
+T0677,B,B_000000108864,count,How many are there?,en,2,T0676,P034,with_history,online,True,20,qwen2.5vl:7b,,babble,T0677.wav,Samantha,972.0,B_000000108864,1,134
+T0678,B,B_000000108864,count,How many are there?,en,2,T0676,P034,no_history,online,True,20,qwen2.5vl:7b,,babble,T0678.wav,Samantha,972.0,B_000000108864,1,135
+T0679,B,B_000000110972,what_is,Что передо мной?,ru,bear,,,none,online,False,,qwen2.5vl:3b,,,,,,B_000000110972,4,116
+T0680,B,B_000000110972,count,Сколько их?,ru,1,T0679,P035,with_history,online,False,,qwen2.5vl:3b,,,,,,B_000000110972,4,117
+T0681,B,B_000000110972,count,Сколько их?,ru,1,T0679,P035,no_history,online,False,,qwen2.5vl:3b,,,,,,B_000000110972,4,118
+T0682,B,B_000000113051,what_is,What is in front of me?,en,boat,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000113051,3,170
+T0683,B,B_000000113051,purpose,What is it used for?,en,boat,T0682,P036,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000113051,3,171
+T0684,B,B_000000113051,purpose,What is it used for?,en,boat,T0682,P036,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000113051,3,172
+T0685,B,B_000000118209,what_is,Что передо мной?,ru,horse,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000118209,1,66
+T0686,B,B_000000118209,count,Сколько их?,ru,2,T0685,P037,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000118209,1,68
+T0687,B,B_000000118209,count,Сколько их?,ru,2,T0685,P037,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000118209,1,67
+T0688,B,B_000000122745,what_is,What is in front of me?,en,stop sign,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000122745,1,128
+T0689,B,B_000000122745,count,How many are there?,en,1,T0688,P038,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000122745,1,129
+T0690,B,B_000000122745,count,How many are there?,en,1,T0688,P038,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000122745,1,130
+T0691,B,B_000000127476,what_is,Что передо мной?,ru,pizza,,,none,online,False,,qwen2.5vl:3b,,,,,,B_000000127476,4,191
+T0692,B,B_000000127476,purpose,Для чего это используют?,ru,pizza,T0691,P039,with_history,online,False,,qwen2.5vl:3b,,,,,,B_000000127476,4,193
+T0693,B,B_000000127476,purpose,Для чего это используют?,ru,pizza,T0691,P039,no_history,online,False,,qwen2.5vl:3b,,,,,,B_000000127476,4,192
+T0694,B,B_000000127494,what_is,What is in front of me?,en,spoon,,,none,online,True,10,qwen2.5vl:3b,,babble,T0694.wav,Flo (English (US)),1680.0,B_000000127494,3,93
+T0695,B,B_000000127494,count,How many are there?,en,1,T0694,P040,with_history,online,True,10,qwen2.5vl:3b,,babble,T0695.wav,Daniel,1050.0,B_000000127494,3,94
+T0696,B,B_000000127494,count,How many are there?,en,1,T0694,P040,no_history,online,True,10,qwen2.5vl:3b,,babble,T0696.wav,Samantha,972.0,B_000000127494,3,95
+T0697,B,B_000000129322,what_is,Что передо мной?,ru,toilet,,,none,online,False,,qwen2.5vl:3b,,,,,,B_000000129322,4,220
+T0698,B,B_000000129322,purpose,Для чего это используют?,ru,toilet,T0697,P041,with_history,online,False,,qwen2.5vl:3b,,,,,,B_000000129322,4,221
+T0699,B,B_000000129322,purpose,Для чего это используют?,ru,toilet,T0697,P041,no_history,online,False,,qwen2.5vl:3b,,,,,,B_000000129322,4,222
+T0700,B,B_000000132622,what_is,What is in front of me?,en,bear,,,none,online,True,clean,qwen2.5vl:7b,,street,T0700.wav,Samantha,1198.0,B_000000132622,2,131
+T0701,B,B_000000132622,count,How many are there?,en,1,T0700,P042,with_history,online,True,clean,qwen2.5vl:7b,,street,T0701.wav,Reed (English (US)),1261.0,B_000000132622,2,132
+T0702,B,B_000000132622,count,How many are there?,en,1,T0700,P042,no_history,online,True,clean,qwen2.5vl:7b,,street,T0702.wav,Daniel,1050.0,B_000000132622,2,133
+T0703,B,B_000000133631,what_is,Что передо мной?,ru,elephant,,,none,online,True,10,qwen2.5vl:7b,,babble,T0703.wav,Milena,948.0,B_000000133631,1,241
+T0704,B,B_000000133631,count,Сколько их?,ru,1,T0703,P043,with_history,online,True,10,qwen2.5vl:7b,,babble,T0704.wav,Milena,728.0,B_000000133631,1,243
+T0705,B,B_000000133631,count,Сколько их?,ru,1,T0703,P043,no_history,online,True,10,qwen2.5vl:7b,,babble,T0705.wav,Milena,728.0,B_000000133631,1,242
+T0706,B,B_000000135670,what_is,What is in front of me?,en,bicycle,,,none,online,True,20,qwen2.5vl:3b,,babble,T0706.wav,Flo (English (US)),1680.0,B_000000135670,3,17
+T0707,B,B_000000135670,count,How many are there?,en,1,T0706,P044,with_history,online,True,20,qwen2.5vl:3b,,babble,T0707.wav,Samantha,972.0,B_000000135670,3,18
+T0708,B,B_000000135670,count,How many are there?,en,1,T0706,P044,no_history,online,True,20,qwen2.5vl:3b,,babble,T0708.wav,Flo (English (US)),1261.0,B_000000135670,3,19
+T0709,B,B_000000147745,what_is,Что передо мной?,ru,truck,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000147745,1,185
+T0710,B,B_000000147745,purpose,Для чего это используют?,ru,truck,T0709,P045,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000147745,1,186
+T0711,B,B_000000147745,purpose,Для чего это используют?,ru,truck,T0709,P045,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000147745,1,187
+T0712,B,B_000000152465,what_is,What is in front of me?,en,fire hydrant,,,none,online,True,20,qwen2.5vl:3b,,babble,T0712.wav,Flo (English (US)),1680.0,B_000000152465,1,97
+T0713,B,B_000000152465,count,How many are there?,en,1,T0712,P046,with_history,online,True,20,qwen2.5vl:3b,,babble,T0713.wav,Samantha,972.0,B_000000152465,1,99
+T0714,B,B_000000152465,count,How many are there?,en,1,T0712,P046,no_history,online,True,20,qwen2.5vl:3b,,babble,T0714.wav,Reed (English (US)),1261.0,B_000000152465,1,98
+T0715,B,B_000000157098,what_is,Что передо мной?,ru,giraffe,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000157098,3,90
+T0716,B,B_000000157098,count,Сколько их?,ru,3,T0715,P047,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000157098,3,92
+T0717,B,B_000000157098,count,Сколько их?,ru,3,T0715,P047,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000157098,3,91
+T0718,B,B_000000160666,what_is,What is in front of me?,en,toothbrush,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000160666,3,52
+T0719,B,B_000000160666,purpose,What is it used for?,en,toothbrush,T0718,P048,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000160666,3,54
+T0720,B,B_000000160666,purpose,What is it used for?,en,toothbrush,T0718,P048,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000160666,3,53
+T0721,B,B_000000163155,what_is,Что передо мной?,ru,cat,,,none,online,False,,qwen2.5vl:3b,,,,,,B_000000163155,4,31
+T0722,B,B_000000163155,count,Сколько их?,ru,1,T0721,P049,with_history,online,False,,qwen2.5vl:3b,,,,,,B_000000163155,4,32
+T0723,B,B_000000163155,count,Сколько их?,ru,1,T0721,P049,no_history,online,False,,qwen2.5vl:3b,,,,,,B_000000163155,4,33
+T0724,B,B_000000166642,what_is,What is in front of me?,en,elephant,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000166642,3,197
+T0725,B,B_000000166642,count,How many are there?,en,1,T0724,P050,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000166642,3,199
+T0726,B,B_000000166642,count,How many are there?,en,1,T0724,P050,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000166642,3,198
+T0727,B,B_000000167902,what_is,Что передо мной?,ru,bird,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000167902,1,125
+T0728,B,B_000000167902,count,Сколько их?,ru,1,T0727,P051,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000167902,1,126
+T0729,B,B_000000167902,count,Сколько их?,ru,1,T0727,P051,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000167902,1,127
+T0730,B,B_000000172977,what_is,What is in front of me?,en,zebra,,,none,online,True,10,qwen2.5vl:7b,,babble,T0730.wav,Daniel,1395.0,B_000000172977,2,207
+T0731,B,B_000000172977,count,How many are there?,en,1,T0730,P052,with_history,online,True,10,qwen2.5vl:7b,,babble,T0731.wav,Daniel,1050.0,B_000000172977,2,208
+T0732,B,B_000000172977,count,How many are there?,en,1,T0730,P052,no_history,online,True,10,qwen2.5vl:7b,,babble,T0732.wav,Daniel,1050.0,B_000000172977,2,209
+T0733,B,B_000000176847,what_is,Что передо мной?,ru,bird,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000176847,3,20
+T0734,B,B_000000176847,count,Сколько их?,ru,1,T0733,P053,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000176847,3,22
+T0735,B,B_000000176847,count,Сколько их?,ru,1,T0733,P053,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000176847,3,21
+T0736,B,B_000000186938,what_is,What is in front of me?,en,bird,,,none,online,True,10,qwen2.5vl:7b,,street,T0736.wav,Samantha,1198.0,B_000000186938,4,93
+T0737,B,B_000000186938,count,How many are there?,en,1,T0736,P054,with_history,online,True,10,qwen2.5vl:7b,,street,T0737.wav,Flo (English (US)),1261.0,B_000000186938,4,95
+T0738,B,B_000000186938,count,How many are there?,en,1,T0736,P054,no_history,online,True,10,qwen2.5vl:7b,,street,T0738.wav,Reed (English (US)),1261.0,B_000000186938,4,94
+T0739,B,B_000000189310,what_is,Что передо мной?,ru,chair,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000189310,2,55
+T0740,B,B_000000189310,count,Сколько их?,ru,1,T0739,P055,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000189310,2,57
+T0741,B,B_000000189310,count,Сколько их?,ru,1,T0739,P055,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000189310,2,56
+T0742,B,B_000000189698,what_is,What is in front of me?,en,truck,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000189698,3,234
+T0743,B,B_000000189698,purpose,What is it used for?,en,truck,T0742,P056,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000189698,3,235
+T0744,B,B_000000189698,purpose,What is it used for?,en,truck,T0742,P056,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000189698,3,236
+T0745,B,B_000000193494,what_is,Что передо мной?,ru,bed,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000193494,1,226
+T0746,B,B_000000193494,count,Сколько их?,ru,1,T0745,P057,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000193494,1,228
+T0747,B,B_000000193494,count,Сколько их?,ru,1,T0745,P057,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000193494,1,227
+T0748,B,B_000000201025,what_is,What is in front of me?,en,elephant,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000201025,4,214
+T0749,B,B_000000201025,count,How many are there?,en,2,T0748,P058,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000201025,4,216
+T0750,B,B_000000201025,count,How many are there?,en,2,T0748,P058,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000201025,4,215
+T0751,B,B_000000208901,what_is,Что передо мной?,ru,airplane,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000208901,4,149
+T0752,B,B_000000208901,purpose,Для чего это используют?,ru,airplane,T0751,P059,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000208901,4,151
+T0753,B,B_000000208901,purpose,Для чего это используют?,ru,airplane,T0751,P059,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000208901,4,150
+T0754,B,B_000000209972,what_is,What is in front of me?,en,boat,,,none,online,True,10,qwen2.5vl:7b,,babble,T0754.wav,Flo (English (US)),1680.0,B_000000209972,1,59
+T0755,B,B_000000209972,count,How many are there?,en,1,T0754,P060,with_history,online,True,10,qwen2.5vl:7b,,babble,T0755.wav,Reed (English (US)),1261.0,B_000000209972,1,61
+T0756,B,B_000000209972,count,How many are there?,en,1,T0754,P060,no_history,online,True,10,qwen2.5vl:7b,,babble,T0756.wav,Daniel,1050.0,B_000000209972,1,60
+T0757,B,B_000000211069,what_is,Что передо мной?,ru,giraffe,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000211069,2,237
+T0758,B,B_000000211069,count,Сколько их?,ru,2,T0757,P061,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000211069,2,239
+T0759,B,B_000000211069,count,Сколько их?,ru,2,T0757,P061,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000211069,2,238
+T0760,B,B_000000217425,what_is,What is in front of me?,en,clock,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000217425,2,66
+T0761,B,B_000000217425,purpose,What is it used for?,en,clock,T0760,P062,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000217425,2,67
+T0762,B,B_000000217425,purpose,What is it used for?,en,clock,T0760,P062,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000217425,2,68
+T0763,B,B_000000227686,what_is,Что передо мной?,ru,horse,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000227686,3,12
+T0764,B,B_000000227686,count,Сколько их?,ru,1,T0763,P063,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000227686,3,13
+T0765,B,B_000000227686,count,Сколько их?,ru,1,T0763,P063,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000227686,3,14
+T0766,B,B_000000229753,what_is,What is in front of me?,en,giraffe,,,none,online,False,,qwen2.5vl:3b,,,,,,B_000000229753,3,156
+T0767,B,B_000000229753,count,How many are there?,en,2,T0766,P064,with_history,online,False,,qwen2.5vl:3b,,,,,,B_000000229753,3,158
+T0768,B,B_000000229753,count,How many are there?,en,2,T0766,P064,no_history,online,False,,qwen2.5vl:3b,,,,,,B_000000229753,3,157
+T0769,B,B_000000232489,what_is,Что передо мной?,ru,pizza,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000232489,2,167
+T0770,B,B_000000232489,count,Сколько их?,ru,1,T0769,P065,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000232489,2,169
+T0771,B,B_000000232489,count,Сколько их?,ru,1,T0769,P065,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000232489,2,168
+T0772,B,B_000000233139,what_is,What is in front of me?,en,clock,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000233139,1,90
+T0773,B,B_000000233139,purpose,What is it used for?,en,clock,T0772,P066,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000233139,1,91
+T0774,B,B_000000233139,purpose,What is it used for?,en,clock,T0772,P066,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000233139,1,92
+T0775,B,B_000000234413,what_is,Что передо мной?,ru,toilet,,,none,online,False,,qwen2.5vl:3b,,,,,,B_000000234413,3,159
+T0776,B,B_000000234413,count,Сколько их?,ru,1,T0775,P067,with_history,online,False,,qwen2.5vl:3b,,,,,,B_000000234413,3,160
+T0777,B,B_000000234413,count,Сколько их?,ru,1,T0775,P067,no_history,online,False,,qwen2.5vl:3b,,,,,,B_000000234413,3,161
+T0778,B,B_000000234660,what_is,What is in front of me?,en,train,,,none,online,True,10,qwen2.5vl:7b,,babble,T0778.wav,Daniel,1395.0,B_000000234660,3,142
+T0779,B,B_000000234660,purpose,What is it used for?,en,train,T0778,P068,with_history,online,True,10,qwen2.5vl:7b,,babble,T0779.wav,Daniel,1268.0,B_000000234660,3,143
+T0780,B,B_000000234660,purpose,What is it used for?,en,train,T0778,P068,no_history,online,True,10,qwen2.5vl:7b,,babble,T0780.wav,Daniel,1268.0,B_000000234660,3,144
+T0781,B,B_000000234779,what_is,Что передо мной?,ru,sandwich,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000234779,2,13
+T0782,B,B_000000234779,count,Сколько их?,ru,2,T0781,P069,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000234779,2,15
+T0783,B,B_000000234779,count,Сколько их?,ru,2,T0781,P069,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000234779,2,14
+T0784,B,B_000000242287,what_is,What is in front of me?,en,bicycle,,,none,online,True,clean,qwen2.5vl:3b,,babble,T0784.wav,Samantha,1198.0,B_000000242287,3,130
+T0785,B,B_000000242287,purpose,What is it used for?,en,bicycle,T0784,P070,with_history,online,True,clean,qwen2.5vl:3b,,babble,T0785.wav,Samantha,1140.0,B_000000242287,3,131
+T0786,B,B_000000242287,purpose,What is it used for?,en,bicycle,T0784,P070,no_history,online,True,clean,qwen2.5vl:3b,,babble,T0786.wav,Reed (English (US)),1367.0,B_000000242287,3,132
+T0787,B,B_000000245651,what_is,Что передо мной?,ru,cake,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000245651,2,126
+T0788,B,B_000000245651,count,Сколько их?,ru,1,T0787,P071,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000245651,2,127
+T0789,B,B_000000245651,count,Сколько их?,ru,1,T0787,P071,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000245651,2,128
+T0790,B,B_000000249025,what_is,What is in front of me?,en,vase,,,none,online,True,20,qwen2.5vl:7b,,street,T0790.wav,Daniel,1395.0,B_000000249025,1,238
+T0791,B,B_000000249025,purpose,What is it used for?,en,vase,T0790,P072,with_history,online,True,20,qwen2.5vl:7b,,street,T0791.wav,Samantha,1140.0,B_000000249025,1,240
+T0792,B,B_000000249025,purpose,What is it used for?,en,vase,T0790,P072,no_history,online,True,20,qwen2.5vl:7b,,street,T0792.wav,Daniel,1268.0,B_000000249025,1,239
+T0793,B,B_000000252332,what_is,Что передо мной?,ru,stop sign,,,none,online,False,,qwen2.5vl:3b,,,,,,B_000000252332,2,180
+T0794,B,B_000000252332,count,Сколько их?,ru,1,T0793,P073,with_history,online,False,,qwen2.5vl:3b,,,,,,B_000000252332,2,181
+T0795,B,B_000000252332,count,Сколько их?,ru,1,T0793,P073,no_history,online,False,,qwen2.5vl:3b,,,,,,B_000000252332,2,182
+T0796,B,B_000000255965,what_is,What is in front of me?,en,cat,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000255965,2,71
+T0797,B,B_000000255965,count,How many are there?,en,1,T0796,P074,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000255965,2,73
+T0798,B,B_000000255965,count,How many are there?,en,1,T0796,P074,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000255965,2,72
+T0799,B,B_000000263644,what_is,Что передо мной?,ru,bed,,,none,online,False,,qwen2.5vl:3b,,,,,,B_000000263644,4,176
+T0800,B,B_000000263644,purpose,Для чего это используют?,ru,bed,T0799,P075,with_history,online,False,,qwen2.5vl:3b,,,,,,B_000000263644,4,178
+T0801,B,B_000000263644,purpose,Для чего это используют?,ru,bed,T0799,P075,no_history,online,False,,qwen2.5vl:3b,,,,,,B_000000263644,4,177
+T0802,B,B_000000268375,what_is,What is in front of me?,en,elephant,,,none,online,False,,qwen2.5vl:3b,,,,,,B_000000268375,4,226
+T0803,B,B_000000268375,count,How many are there?,en,2,T0802,P076,with_history,online,False,,qwen2.5vl:3b,,,,,,B_000000268375,4,228
+T0804,B,B_000000268375,count,How many are there?,en,2,T0802,P076,no_history,online,False,,qwen2.5vl:3b,,,,,,B_000000268375,4,227
+T0805,B,B_000000288391,what_is,Что передо мной?,ru,cell phone,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000288391,4,57
+T0806,B,B_000000288391,count,Сколько их?,ru,1,T0805,P077,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000288391,4,59
+T0807,B,B_000000288391,count,Сколько их?,ru,1,T0805,P077,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000288391,4,58
+T0808,B,B_000000288882,what_is,What is in front of me?,en,giraffe,,,none,online,True,20,qwen2.5vl:7b,,babble,T0808.wav,Samantha,1198.0,B_000000288882,4,165
+T0809,B,B_000000288882,count,How many are there?,en,2,T0808,P078,with_history,online,True,20,qwen2.5vl:7b,,babble,T0809.wav,Flo (English (US)),1261.0,B_000000288882,4,166
+T0810,B,B_000000288882,count,How many are there?,en,2,T0808,P078,no_history,online,True,20,qwen2.5vl:7b,,babble,T0810.wav,Samantha,972.0,B_000000288882,4,167
+T0811,B,B_000000290833,what_is,Что передо мной?,ru,zebra,,,none,online,True,clean,qwen2.5vl:3b,,babble,T0811.wav,Milena,948.0,B_000000290833,2,191
+T0812,B,B_000000290833,count,Сколько их?,ru,2,T0811,P079,with_history,online,True,clean,qwen2.5vl:3b,,babble,T0812.wav,Milena,728.0,B_000000290833,2,193
+T0813,B,B_000000290833,count,Сколько их?,ru,2,T0811,P079,no_history,online,True,clean,qwen2.5vl:3b,,babble,T0813.wav,Milena,728.0,B_000000290833,2,192
+T0814,B,B_000000304545,what_is,What is in front of me?,en,suitcase,,,none,online,True,10,qwen2.5vl:7b,,babble,T0814.wav,Reed (English (US)),1680.0,B_000000304545,1,122
+T0815,B,B_000000304545,purpose,What is it used for?,en,suitcase,T0814,P080,with_history,online,True,10,qwen2.5vl:7b,,babble,T0815.wav,Samantha,1140.0,B_000000304545,1,124
+T0816,B,B_000000304545,purpose,What is it used for?,en,suitcase,T0814,P080,no_history,online,True,10,qwen2.5vl:7b,,babble,T0816.wav,Samantha,1140.0,B_000000304545,1,123
+T0817,B,B_000000308193,what_is,Что передо мной?,ru,clock,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000308193,3,133
+T0818,B,B_000000308193,count,Сколько их?,ru,1,T0817,P081,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000308193,3,134
+T0819,B,B_000000308193,count,Сколько их?,ru,1,T0817,P081,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000308193,3,135
+T0820,B,B_000000309452,what_is,What is in front of me?,en,bird,,,none,online,False,,qwen2.5vl:3b,,,,,,B_000000309452,2,35
+T0821,B,B_000000309452,count,How many are there?,en,1,T0820,P082,with_history,online,False,,qwen2.5vl:3b,,,,,,B_000000309452,2,36
+T0822,B,B_000000309452,count,How many are there?,en,1,T0820,P082,no_history,online,False,,qwen2.5vl:3b,,,,,,B_000000309452,2,37
+T0823,B,B_000000311518,what_is,Что передо мной?,ru,boat,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000311518,1,27
+T0824,B,B_000000311518,purpose,Для чего это используют?,ru,boat,T0823,P083,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000311518,1,28
+T0825,B,B_000000311518,purpose,Для чего это используют?,ru,boat,T0823,P083,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000311518,1,29
+T0826,B,B_000000314541,what_is,What is in front of me?,en,bench,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000314541,1,157
+T0827,B,B_000000314541,count,How many are there?,en,1,T0826,P084,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000314541,1,159
+T0828,B,B_000000314541,count,How many are there?,en,1,T0826,P084,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000314541,1,158
+T0829,B,B_000000322829,what_is,Что передо мной?,ru,bench,,,none,online,False,,qwen2.5vl:3b,,,,,,B_000000322829,3,239
+T0830,B,B_000000322829,purpose,Для чего это используют?,ru,bench,T0829,P085,with_history,online,False,,qwen2.5vl:3b,,,,,,B_000000322829,3,241
+T0831,B,B_000000322829,purpose,Для чего это используют?,ru,bench,T0829,P085,no_history,online,False,,qwen2.5vl:3b,,,,,,B_000000322829,3,240
+T0832,B,B_000000325527,what_is,What is in front of me?,en,teddy bear,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000325527,2,40
+T0833,B,B_000000325527,count,How many are there?,en,1,T0832,P086,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000325527,2,41
+T0834,B,B_000000325527,count,How many are there?,en,1,T0832,P086,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000325527,2,42
+T0835,B,B_000000330790,what_is,Что передо мной?,ru,elephant,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000330790,2,50
+T0836,B,B_000000330790,count,Сколько их?,ru,3,T0835,P087,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000330790,2,51
+T0837,B,B_000000330790,count,Сколько их?,ru,3,T0835,P087,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000330790,2,52
+T0838,B,B_000000335800,what_is,What is in front of me?,en,traffic light,,,none,online,True,clean,qwen2.5vl:7b,,street,T0838.wav,Daniel,1395.0,B_000000335800,3,7
+T0839,B,B_000000335800,purpose,What is it used for?,en,traffic light,T0838,P088,with_history,online,True,clean,qwen2.5vl:7b,,street,T0839.wav,Samantha,1140.0,B_000000335800,3,9
+T0840,B,B_000000335800,purpose,What is it used for?,en,traffic light,T0838,P088,no_history,online,True,clean,qwen2.5vl:7b,,street,T0840.wav,Samantha,1140.0,B_000000335800,3,8
+T0841,B,B_000000343934,what_is,Что передо мной?,ru,motorcycle,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000343934,4,78
+T0842,B,B_000000343934,count,Сколько их?,ru,1,T0841,P089,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000343934,4,80
+T0843,B,B_000000343934,count,Сколько их?,ru,1,T0841,P089,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000343934,4,79
+T0844,B,B_000000347456,what_is,What is in front of me?,en,elephant,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000347456,3,183
+T0845,B,B_000000347456,count,How many are there?,en,2,T0844,P090,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000347456,3,185
+T0846,B,B_000000347456,count,How many are there?,en,2,T0844,P090,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000347456,3,184
+T0847,B,B_000000355610,what_is,Что передо мной?,ru,teddy bear,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000355610,4,100
+T0848,B,B_000000355610,purpose,Для чего это используют?,ru,teddy bear,T0847,P091,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000355610,4,101
+T0849,B,B_000000355610,purpose,Для чего это используют?,ru,teddy bear,T0847,P091,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000355610,4,102
+T0850,B,B_000000355677,what_is,What is in front of me?,en,surfboard,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000355677,1,176
+T0851,B,B_000000355677,count,How many are there?,en,1,T0850,P092,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000355677,1,177
+T0852,B,B_000000355677,count,How many are there?,en,1,T0850,P092,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000355677,1,178
+T0853,B,B_000000356498,what_is,Что передо мной?,ru,broccoli,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000356498,1,136
+T0854,B,B_000000356498,purpose,Для чего это используют?,ru,broccoli,T0853,P093,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000356498,1,137
+T0855,B,B_000000356498,purpose,Для чего это используют?,ru,broccoli,T0853,P093,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000356498,1,138
+T0856,B,B_000000359855,what_is,What is in front of me?,en,suitcase,,,none,online,True,10,qwen2.5vl:3b,,babble,T0856.wav,Reed (English (US)),1680.0,B_000000359855,2,88
+T0857,B,B_000000359855,count,How many are there?,en,1,T0856,P094,with_history,online,True,10,qwen2.5vl:3b,,babble,T0857.wav,Reed (English (US)),1261.0,B_000000359855,2,90
+T0858,B,B_000000359855,count,How many are there?,en,1,T0856,P094,no_history,online,True,10,qwen2.5vl:3b,,babble,T0858.wav,Daniel,1050.0,B_000000359855,2,89
+T0859,B,B_000000375015,what_is,Что передо мной?,ru,bear,,,none,online,True,10,qwen2.5vl:3b,,babble,T0859.wav,Milena,948.0,B_000000375015,4,36
+T0860,B,B_000000375015,count,Сколько их?,ru,1,T0859,P095,with_history,online,True,10,qwen2.5vl:3b,,babble,T0860.wav,Milena,728.0,B_000000375015,4,38
+T0861,B,B_000000375015,count,Сколько их?,ru,1,T0859,P095,no_history,online,True,10,qwen2.5vl:3b,,babble,T0861.wav,Milena,728.0,B_000000375015,4,37
+T0862,B,B_000000380203,what_is,What is in front of me?,en,horse,,,none,online,True,clean,qwen2.5vl:7b,,street,T0862.wav,Reed (English (US)),1680.0,B_000000380203,4,22
+T0863,B,B_000000380203,count,How many are there?,en,1,T0862,P096,with_history,online,True,clean,qwen2.5vl:7b,,street,T0863.wav,Flo (English (US)),1261.0,B_000000380203,4,23
+T0864,B,B_000000380203,count,How many are there?,en,1,T0862,P096,no_history,online,True,clean,qwen2.5vl:7b,,street,T0864.wav,Reed (English (US)),1261.0,B_000000380203,4,24
+T0865,B,B_000000383676,what_is,Что передо мной?,ru,giraffe,,,none,online,True,10,qwen2.5vl:7b,,street,T0865.wav,Milena,948.0,B_000000383676,1,148
+T0866,B,B_000000383676,count,Сколько их?,ru,2,T0865,P097,with_history,online,True,10,qwen2.5vl:7b,,street,T0866.wav,Milena,728.0,B_000000383676,1,149
+T0867,B,B_000000383676,count,Сколько их?,ru,2,T0865,P097,no_history,online,True,10,qwen2.5vl:7b,,street,T0867.wav,Milena,728.0,B_000000383676,1,150
+T0868,B,B_000000386134,what_is,What is in front of me?,en,broccoli,,,none,online,True,20,qwen2.5vl:7b,,babble,T0868.wav,Daniel,1395.0,B_000000386134,1,232
+T0869,B,B_000000386134,purpose,What is it used for?,en,broccoli,T0868,P098,with_history,online,True,20,qwen2.5vl:7b,,babble,T0869.wav,Daniel,1268.0,B_000000386134,1,234
+T0870,B,B_000000386134,purpose,What is it used for?,en,broccoli,T0868,P098,no_history,online,True,20,qwen2.5vl:7b,,babble,T0870.wav,Samantha,1140.0,B_000000386134,1,233
+T0871,B,B_000000392818,what_is,Что передо мной?,ru,dog,,,none,online,True,10,qwen2.5vl:7b,,street,T0871.wav,Milena,948.0,B_000000392818,4,200
+T0872,B,B_000000392818,count,Сколько их?,ru,1,T0871,P099,with_history,online,True,10,qwen2.5vl:7b,,street,T0872.wav,Milena,728.0,B_000000392818,4,201
+T0873,B,B_000000392818,count,Сколько их?,ru,1,T0871,P099,no_history,online,True,10,qwen2.5vl:7b,,street,T0873.wav,Milena,728.0,B_000000392818,4,202
+T0874,B,B_000000397639,what_is,What is in front of me?,en,sheep,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000397639,3,203
+T0875,B,B_000000397639,count,How many are there?,en,2,T0874,P100,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000397639,3,204
+T0876,B,B_000000397639,count,How many are there?,en,2,T0874,P100,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000397639,3,205
+T0877,B,B_000000402519,what_is,Что передо мной?,ru,bird,,,none,online,True,20,qwen2.5vl:3b,,babble,T0877.wav,Milena,948.0,B_000000402519,2,188
+T0878,B,B_000000402519,count,Сколько их?,ru,1,T0877,P101,with_history,online,True,20,qwen2.5vl:3b,,babble,T0878.wav,Milena,728.0,B_000000402519,2,190
+T0879,B,B_000000402519,count,Сколько их?,ru,1,T0877,P101,no_history,online,True,20,qwen2.5vl:3b,,babble,T0879.wav,Milena,728.0,B_000000402519,2,189
+T0880,B,B_000000407518,what_is,What is in front of me?,en,bird,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000407518,1,160
+T0881,B,B_000000407518,count,How many are there?,en,1,T0880,P102,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000407518,1,161
+T0882,B,B_000000407518,count,How many are there?,en,1,T0880,P102,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000407518,1,162
+T0883,B,B_000000418961,what_is,Что передо мной?,ru,clock,,,none,online,True,10,qwen2.5vl:7b,,street,T0883.wav,Milena,948.0,B_000000418961,4,144
+T0884,B,B_000000418961,count,Сколько их?,ru,1,T0883,P103,with_history,online,True,10,qwen2.5vl:7b,,street,T0884.wav,Milena,728.0,B_000000418961,4,146
+T0885,B,B_000000418961,count,Сколько их?,ru,1,T0883,P103,no_history,online,True,10,qwen2.5vl:7b,,street,T0885.wav,Milena,728.0,B_000000418961,4,145
+T0886,B,B_000000419096,what_is,What is in front of me?,en,train,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000419096,3,60
+T0887,B,B_000000419096,purpose,What is it used for?,en,train,T0886,P104,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000419096,3,62
+T0888,B,B_000000419096,purpose,What is it used for?,en,train,T0886,P104,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000419096,3,61
+T0889,B,B_000000423519,what_is,Что передо мной?,ru,bus,,,none,online,True,20,qwen2.5vl:3b,,babble,T0889.wav,Milena,948.0,B_000000423519,3,194
+T0890,B,B_000000423519,count,Сколько их?,ru,1,T0889,P105,with_history,online,True,20,qwen2.5vl:3b,,babble,T0890.wav,Milena,728.0,B_000000423519,3,196
+T0891,B,B_000000423519,count,Сколько их?,ru,1,T0889,P105,no_history,online,True,20,qwen2.5vl:3b,,babble,T0891.wav,Milena,728.0,B_000000423519,3,195
+T0892,B,B_000000426166,what_is,What is in front of me?,en,bicycle,,,none,online,True,clean,qwen2.5vl:7b,,street,T0892.wav,Samantha,1198.0,B_000000426166,4,105
+T0893,B,B_000000426166,purpose,What is it used for?,en,bicycle,T0892,P106,with_history,online,True,clean,qwen2.5vl:7b,,street,T0893.wav,Samantha,1140.0,B_000000426166,4,107
+T0894,B,B_000000426166,purpose,What is it used for?,en,bicycle,T0892,P106,no_history,online,True,clean,qwen2.5vl:7b,,street,T0894.wav,Flo (English (US)),1367.0,B_000000426166,4,106
+T0895,B,B_000000445248,what_is,Что передо мной?,ru,elephant,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000445248,3,73
+T0896,B,B_000000445248,count,Сколько их?,ru,3,T0895,P107,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000445248,3,75
+T0897,B,B_000000445248,count,Сколько их?,ru,3,T0895,P107,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000445248,3,74
+T0898,B,B_000000446207,what_is,What is in front of me?,en,cell phone,,,none,online,True,10,qwen2.5vl:7b,,babble,T0898.wav,Flo (English (US)),1680.0,B_000000446207,1,73
+T0899,B,B_000000446207,count,How many are there?,en,1,T0898,P108,with_history,online,True,10,qwen2.5vl:7b,,babble,T0899.wav,Daniel,1050.0,B_000000446207,1,75
+T0900,B,B_000000446207,count,How many are there?,en,1,T0898,P108,no_history,online,True,10,qwen2.5vl:7b,,babble,T0900.wav,Samantha,972.0,B_000000446207,1,74
+T0901,B,B_000000446703,what_is,Что передо мной?,ru,teddy bear,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000446703,3,67
+T0902,B,B_000000446703,purpose,Для чего это используют?,ru,teddy bear,T0901,P109,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000446703,3,69
+T0903,B,B_000000446703,purpose,Для чего это используют?,ru,teddy bear,T0901,P109,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000446703,3,68
+T0904,B,B_000000451090,what_is,What is in front of me?,en,boat,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000451090,3,107
+T0905,B,B_000000451090,count,How many are there?,en,1,T0904,P110,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000451090,3,109
+T0906,B,B_000000451090,count,How many are there?,en,1,T0904,P110,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000451090,3,108
+T0907,B,B_000000452122,what_is,Что передо мной?,ru,airplane,,,none,online,True,10,qwen2.5vl:7b,,babble,T0907.wav,Milena,948.0,B_000000452122,4,131
+T0908,B,B_000000452122,purpose,Для чего это используют?,ru,airplane,T0907,P111,with_history,online,True,10,qwen2.5vl:7b,,babble,T0908.wav,Milena,1457.0,B_000000452122,4,133
+T0909,B,B_000000452122,purpose,Для чего это используют?,ru,airplane,T0907,P111,no_history,online,True,10,qwen2.5vl:7b,,babble,T0909.wav,Milena,1457.0,B_000000452122,4,132
+T0910,B,B_000000453860,what_is,What is in front of me?,en,suitcase,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000453860,2,104
+T0911,B,B_000000453860,count,How many are there?,en,2,T0910,P112,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000453860,2,106
+T0912,B,B_000000453860,count,How many are there?,en,2,T0910,P112,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000453860,2,105
+T0913,B,B_000000459757,what_is,Что передо мной?,ru,giraffe,,,none,online,False,,qwen2.5vl:3b,,,,,,B_000000459757,3,70
+T0914,B,B_000000459757,count,Сколько их?,ru,1,T0913,P113,with_history,online,False,,qwen2.5vl:3b,,,,,,B_000000459757,3,72
+T0915,B,B_000000459757,count,Сколько их?,ru,1,T0913,P113,no_history,online,False,,qwen2.5vl:3b,,,,,,B_000000459757,3,71
+T0916,B,B_000000475732,what_is,What is in front of me?,en,cat,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000475732,2,24
+T0917,B,B_000000475732,count,How many are there?,en,1,T0916,P114,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000475732,2,25
+T0918,B,B_000000475732,count,How many are there?,en,1,T0916,P114,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000475732,2,26
+T0919,B,B_000000478286,what_is,Что передо мной?,ru,train,,,none,online,False,,qwen2.5vl:3b,,,,,,B_000000478286,4,154
+T0920,B,B_000000478286,purpose,Для чего это используют?,ru,train,T0919,P115,with_history,online,False,,qwen2.5vl:3b,,,,,,B_000000478286,4,155
+T0921,B,B_000000478286,purpose,Для чего это используют?,ru,train,T0919,P115,no_history,online,False,,qwen2.5vl:3b,,,,,,B_000000478286,4,156
+T0922,B,B_000000481159,what_is,What is in front of me?,en,horse,,,none,online,False,,qwen2.5vl:3b,,,,,,B_000000481159,2,119
+T0923,B,B_000000481159,count,How many are there?,en,1,T0922,P116,with_history,online,False,,qwen2.5vl:3b,,,,,,B_000000481159,2,120
+T0924,B,B_000000481159,count,How many are there?,en,1,T0922,P116,no_history,online,False,,qwen2.5vl:3b,,,,,,B_000000481159,2,121
+T0925,B,B_000000490413,what_is,Что передо мной?,ru,airplane,,,none,online,True,clean,qwen2.5vl:7b,,street,T0925.wav,Milena,948.0,B_000000490413,4,141
+T0926,B,B_000000490413,count,Сколько их?,ru,1,T0925,P117,with_history,online,True,clean,qwen2.5vl:7b,,street,T0926.wav,Milena,728.0,B_000000490413,4,142
+T0927,B,B_000000490413,count,Сколько их?,ru,1,T0925,P117,no_history,online,True,clean,qwen2.5vl:7b,,street,T0927.wav,Milena,728.0,B_000000490413,4,143
+T0928,B,B_000000508482,what_is,What is in front of me?,en,train,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000508482,3,57
+T0929,B,B_000000508482,purpose,What is it used for?,en,train,T0928,P118,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000508482,3,59
+T0930,B,B_000000508482,purpose,What is it used for?,en,train,T0928,P118,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000508482,3,58
+T0931,B,B_000000508639,what_is,Что передо мной?,ru,horse,,,none,online,True,20,qwen2.5vl:7b,,babble,T0931.wav,Milena,948.0,B_000000508639,4,223
+T0932,B,B_000000508639,count,Сколько их?,ru,1,T0931,P119,with_history,online,True,20,qwen2.5vl:7b,,babble,T0932.wav,Milena,728.0,B_000000508639,4,224
+T0933,B,B_000000508639,count,Сколько их?,ru,1,T0931,P119,no_history,online,True,20,qwen2.5vl:7b,,babble,T0933.wav,Milena,728.0,B_000000508639,4,225
+T0934,B,B_000000522940,what_is,What is in front of me?,en,stop sign,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000522940,2,140
+T0935,B,B_000000522940,count,How many are there?,en,1,T0934,P120,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000522940,2,141
+T0936,B,B_000000522940,count,How many are there?,en,1,T0934,P120,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000522940,2,142
+T0937,B,B_000000525286,what_is,Что передо мной?,ru,clock,,,none,online,True,clean,qwen2.5vl:7b,,street,T0937.wav,Milena,948.0,B_000000525286,1,34
+T0938,B,B_000000525286,purpose,Для чего это используют?,ru,clock,T0937,P121,with_history,online,True,clean,qwen2.5vl:7b,,street,T0938.wav,Milena,1457.0,B_000000525286,1,36
+T0939,B,B_000000525286,purpose,Для чего это используют?,ru,clock,T0937,P121,no_history,online,True,clean,qwen2.5vl:7b,,street,T0939.wav,Milena,1457.0,B_000000525286,1,35
+T0940,B,B_000000525322,what_is,What is in front of me?,en,airplane,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000525322,3,45
+T0941,B,B_000000525322,count,How many are there?,en,2,T0940,P122,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000525322,3,47
+T0942,B,B_000000525322,count,How many are there?,en,2,T0940,P122,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000525322,3,46
+T0943,B,B_000000529105,what_is,Что передо мной?,ru,horse,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000529105,4,1
+T0944,B,B_000000529105,count,Сколько их?,ru,1,T0943,P123,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000529105,4,3
+T0945,B,B_000000529105,count,Сколько их?,ru,1,T0943,P123,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000529105,4,2
+T0946,B,B_000000535156,what_is,What is in front of me?,en,elephant,,,none,online,True,clean,qwen2.5vl:7b,,street,T0946.wav,Samantha,1198.0,B_000000535156,4,46
+T0947,B,B_000000535156,count,How many are there?,en,3,T0946,P124,with_history,online,True,clean,qwen2.5vl:7b,,street,T0947.wav,Flo (English (US)),1261.0,B_000000535156,4,48
+T0948,B,B_000000535156,count,How many are there?,en,3,T0946,P124,no_history,online,True,clean,qwen2.5vl:7b,,street,T0948.wav,Samantha,972.0,B_000000535156,4,47
+T0949,B,B_000000543300,what_is,Что передо мной?,ru,boat,,,none,online,True,10,qwen2.5vl:7b,,street,T0949.wav,Milena,948.0,B_000000543300,2,164
+T0950,B,B_000000543300,purpose,Для чего это используют?,ru,boat,T0949,P125,with_history,online,True,10,qwen2.5vl:7b,,street,T0950.wav,Milena,1457.0,B_000000543300,2,166
+T0951,B,B_000000543300,purpose,Для чего это используют?,ru,boat,T0949,P125,no_history,online,True,10,qwen2.5vl:7b,,street,T0951.wav,Milena,1457.0,B_000000543300,2,165
+T0952,B,B_000000545407,what_is,What is in front of me?,en,airplane,,,none,online,True,10,qwen2.5vl:7b,,babble,T0952.wav,Reed (English (US)),1680.0,B_000000545407,2,196
+T0953,B,B_000000545407,count,How many are there?,en,1,T0952,P126,with_history,online,True,10,qwen2.5vl:7b,,babble,T0953.wav,Samantha,972.0,B_000000545407,2,197
+T0954,B,B_000000545407,count,How many are there?,en,1,T0952,P126,no_history,online,True,10,qwen2.5vl:7b,,babble,T0954.wav,Flo (English (US)),1261.0,B_000000545407,2,198
+T0955,B,B_000000551304,what_is,Что передо мной?,ru,toilet,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000551304,2,45
+T0956,B,B_000000551304,purpose,Для чего это используют?,ru,toilet,T0955,P127,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000551304,2,46
+T0957,B,B_000000551304,purpose,Для чего это используют?,ru,toilet,T0955,P127,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000551304,2,47
+T0958,B,B_000000552902,what_is,What is in front of me?,en,zebra,,,none,online,True,20,qwen2.5vl:7b,,babble,T0958.wav,Daniel,1395.0,B_000000552902,4,8
+T0959,B,B_000000552902,count,How many are there?,en,1,T0958,P128,with_history,online,True,20,qwen2.5vl:7b,,babble,T0959.wav,Samantha,972.0,B_000000552902,4,9
+T0960,B,B_000000552902,count,How many are there?,en,1,T0958,P128,no_history,online,True,20,qwen2.5vl:7b,,babble,T0960.wav,Flo (English (US)),1261.0,B_000000552902,4,10
+T0961,B,B_000000555412,what_is,Что передо мной?,ru,pizza,,,none,online,True,20,qwen2.5vl:7b,,babble,T0961.wav,Milena,948.0,B_000000555412,1,216
+T0962,B,B_000000555412,count,Сколько их?,ru,1,T0961,P129,with_history,online,True,20,qwen2.5vl:7b,,babble,T0962.wav,Milena,728.0,B_000000555412,1,217
+T0963,B,B_000000555412,count,Сколько их?,ru,1,T0961,P129,no_history,online,True,20,qwen2.5vl:7b,,babble,T0963.wav,Milena,728.0,B_000000555412,1,218
+T0964,B,B_000000555705,what_is,What is in front of me?,en,cat,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000555705,3,110
+T0965,B,B_000000555705,count,How many are there?,en,2,T0964,P130,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000555705,3,111
+T0966,B,B_000000555705,count,How many are there?,en,2,T0964,P130,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000555705,3,112
+T0967,B,B_000000558073,what_is,Что передо мной?,ru,cat,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000558073,3,25
+T0968,B,B_000000558073,count,Сколько их?,ru,1,T0967,P131,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000558073,3,27
+T0969,B,B_000000558073,count,Сколько их?,ru,1,T0967,P131,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000558073,3,26
+T0970,B,B_000000567432,what_is,What is in front of me?,en,airplane,,,none,online,False,,qwen2.5vl:3b,,,,,,B_000000567432,1,3
+T0971,B,B_000000567432,purpose,What is it used for?,en,airplane,T0970,P132,with_history,online,False,,qwen2.5vl:3b,,,,,,B_000000567432,1,5
+T0972,B,B_000000567432,purpose,What is it used for?,en,airplane,T0970,P132,no_history,online,False,,qwen2.5vl:3b,,,,,,B_000000567432,1,4
+T0973,B,B_000000575500,what_is,Что передо мной?,ru,banana,,,none,online,True,20,qwen2.5vl:7b,,babble,T0973.wav,Milena,948.0,B_000000575500,4,229
+T0974,B,B_000000575500,count,Сколько их?,ru,1,T0973,P133,with_history,online,True,20,qwen2.5vl:7b,,babble,T0974.wav,Milena,728.0,B_000000575500,4,231
+T0975,B,B_000000575500,count,Сколько их?,ru,1,T0973,P133,no_history,online,True,20,qwen2.5vl:7b,,babble,T0975.wav,Milena,728.0,B_000000575500,4,230
+T0976,B,B_000000578967,what_is,What is in front of me?,en,train,,,none,online,True,20,qwen2.5vl:7b,,street,T0976.wav,Daniel,1395.0,B_000000578967,1,76
+T0977,B,B_000000578967,purpose,What is it used for?,en,train,T0976,P134,with_history,online,True,20,qwen2.5vl:7b,,street,T0977.wav,Daniel,1268.0,B_000000578967,1,77
+T0978,B,B_000000578967,purpose,What is it used for?,en,train,T0976,P134,no_history,online,True,20,qwen2.5vl:7b,,street,T0978.wav,Flo (English (US)),1367.0,B_000000578967,1,78
+T0979,B,B_000000580757,what_is,Что передо мной?,ru,fire hydrant,,,none,online,False,,qwen2.5vl:7b,,,,,,B_000000580757,4,244
+T0980,B,B_000000580757,count,Сколько их?,ru,1,T0979,P135,with_history,online,False,,qwen2.5vl:7b,,,,,,B_000000580757,4,246
+T0981,B,B_000000580757,count,Сколько их?,ru,1,T0979,P135,no_history,online,False,,qwen2.5vl:7b,,,,,,B_000000580757,4,245
