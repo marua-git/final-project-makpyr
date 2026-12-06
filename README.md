@@ -1,7 +1,7 @@
 # final-project-makpyr
 
 Final project for **ANL6301 Introduction to Data Science** (IITU).
-Author: **Makpyr Marua**, group IT2-2306. Individual course project; the topic comes from the diploma project of the team **Makpyr Marua, Makpyr Alua, Toktarbay Adilet** (a context-aware AI assistant for Rokid smart glasses).
+Author: **Makpyr Marua**, group IT2-2306. Project of the team **Makpyr Marua, Makpyr Alua, Toktarbay Adilet** (a context-aware AI assistant for Rokid smart glasses).
 
 | Deliverable | File | Built by |
 |---|---|---|
