@@ -26,7 +26,7 @@ BLUE, GREEN, RED, ORANGE_2 = RGBColor(0x25, 0x7D, 0xE0), RGBColor(0x00, 0x8A, 0x
 FONT = "Arial"
 W, H = Inches(13.333), Inches(7.5)
 N_SLIDES = 9
-FOOTER = "ANL6301  ·  Макпыр Маруа, IT2-2306  ·  1 строка = 1 запрос  ·  4 блока, 06.12.2026  ·  числа из notebooks/final_project.ipynb"
+FOOTER = "ANL6301  ·  Макпыр Маруа, IT2-2306  ·  1 строка = 1 запрос  ·  4 блока  ·  числа из notebooks/final_project.ipynb"
 
 
 # ------------------------------------------------------------------ drawing helpers

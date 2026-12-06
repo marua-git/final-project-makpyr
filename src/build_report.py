@@ -13,7 +13,6 @@ import json
 import re
 import subprocess
 import sys
-from datetime import date
 
 import pandas as pd
 from docx import Document
@@ -324,9 +323,9 @@ def build():
     for _ in range(4):
         doc.add_paragraph()
     for line in (f"Автор: {AUTHOR}, группа {GROUP}", f"Тема из дипломного проекта команды: {TEAM}", f"Email: {EMAIL}",
-                 f"Дата сдачи: {date.today():%d.%m.%Y}", f"Репозиторий: {REPO}"):
+                 f"Репозиторий: {REPO}"):
         R.p(line, align=WD_ALIGN_PARAGRAPH.LEFT)
-    R.p("Источники данных: собственные замеры на стенде MacBook Air M4 (06.12.2026); фотографии "
+    R.p("Источники данных: собственные замеры на стенде MacBook Air M4; фотографии "
         "COCO 2017 (лицензии CC BY 2.0 и CC BY-SA 2.0); речь Google FLEURS (CC BY 4.0); "
         "собственные текстовые карточки и шумы, сгенерированные кодом.", align=WD_ALIGN_PARAGRAPH.LEFT)
 
@@ -393,7 +392,7 @@ def build():
     R.p(f"Все запросы прогнаны на одном стенде: MacBook Air M4, 24 ГБ, macOS 15.6, от сети, режим энергосбережения "
         f"выключен; состояние питания и нагрев записаны в каждую строку. В задании планировался Mac Mini, но доступен "
         f"был ноутбук — это отклонение учтено в ограничениях. Сбор шёл "
-        f"{F['t0']:%d.%m.%Y} с {F['t0']:%H:%M} до {F['t1']:%H:%M}. Движки: Whisper large-v3-turbo [6] (mlx-whisper), "
+        f"одни сутки, с {F['t0']:%H:%M} до {F['t1']:%H:%M}. Движки: Whisper large-v3-turbo [6] (mlx-whisper), "
         f"Tesseract 5.5.3 (eng+rus+kaz) [10] и EasyOCR (ru+en), Qwen2.5-VL 7B и 3B [8] в Ollama, синтез речи macOS "
         f"`say`. Версии и контрольные суммы моделей записаны в data/raw/bench_passport.json.")
     blocks = pd.DataFrame([
