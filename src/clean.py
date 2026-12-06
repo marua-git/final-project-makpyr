@@ -1,6 +1,6 @@
 """Cleaning policy for the benchmark log (one row = one request = one attempt in the raw log).
 
-Order of operations (fixed; notebook 02 and chapter 3 of the report follow it):
+Order of operations (fixed; part 2 of notebooks/final_project.ipynb and chapter 3 of the report follow it):
 1. Column names -> snake_case.
 2. Types: ts_* -> datetime, 0/1 flags -> boolean, labels -> category.
 3. Duplicates: the same task_id can appear several times (a retry, or a pilot run that was
@@ -12,8 +12,8 @@ Order of operations (fixed; notebook 02 and chapter 3 of the report follow it):
    e.g. "ocr+vlm+tts") -> flag latency_outlier, nothing is dropped. Cold start -> is_cold.
 6. Inconsistent labels -> one dictionary (LABELS): languages, engines, model names.
 
-Raw files are only read. The result goes to data/processed/requests_clean.csv (notebook 02);
-the merge with the task catalogues and images is a transformation step (notebook 03, merge_catalogue).
+Raw files are only read. The result goes to data/processed/requests_clean.csv (notebook part 2);
+the merge with the task catalogues and images is a transformation step (notebook part 3, merge_catalogue).
 """
 
 from __future__ import annotations

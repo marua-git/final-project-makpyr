@@ -1,4 +1,4 @@
-"""Features for notebooks 03-05: quality metrics, NFR flags and features known before a request.
+"""Features for parts 3-5 of the notebook: quality metrics, NFR flags and features known before a request.
 
 Correctness (target is_correct), one rule per kind of request:
 - read_text (Block A): CER of the answer <= CER_OK. One wrong letter in a 20-letter phrase is
@@ -8,7 +8,7 @@ Correctness (target is_correct), one rule per kind of request:
 - purpose: the answer names a use of the object (labels.PURPOSE).
 Block A2 (OCR only) uses the read_text rule on the OCR text. Block D (speech only) has no
 is_correct; its quality is WER.
-The keyword judge is an approximation: notebook 03 checks it by hand on a sample.
+The keyword judge is an approximation: part 3 of the notebook checks it against the author's hand labels on a sample.
 """
 
 from __future__ import annotations

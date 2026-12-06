@@ -54,6 +54,13 @@ def save(fig, name: str):
     FIGURES.mkdir(parents=True, exist_ok=True)
     path = FIGURES / f"{name}.png"
     fig.savefig(path)
+    try:  # also show the figure under the cell when running inside Jupyter (no-op in plain Python)
+        from IPython import get_ipython
+        from IPython.display import display
+        if get_ipython() is not None:
+            display(fig)
+    except ImportError:
+        pass
     plt.close(fig)
     return path
 

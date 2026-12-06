@@ -1,9 +1,9 @@
-"""Run notebooks 01-05 in order, top to bottom, as 'Restart Kernel -> Run All' would.
+"""Run the project notebook top to bottom, as 'Restart Kernel -> Run All' would.
 
     python src/run_notebooks.py
 
-Each notebook is executed in a fresh kernel and saved with its outputs; a failing cell
-(including a failing assert) stops the run with the notebook name.
+The notebook is executed in a fresh kernel and saved with its outputs; a failing cell
+(including a failing assert) stops the run and names the cell.
 """
 
 from __future__ import annotations
@@ -15,7 +15,7 @@ from nbclient import NotebookClient
 
 from paths import NOTEBOOKS, ensure_output_dirs
 
-ORDER = ["01_ingest_profile", "02_clean", "03_transform_eda", "04_inference_tests", "05_models"]
+ORDER = ["final_project"]  # one notebook, parts 1-5 (import, cleaning, EDA, tests, models)
 
 
 def main():

@@ -1,9 +1,16 @@
 # final-project-makpyr
 
 Final project for **ANL6301 Introduction to Data Science** (IITU).
-Author: Makpyr Marua, group IT2-2306. Individual project; the topic comes from the team diploma on a context-aware AI assistant for Rokid smart glasses.
+Author: **Makpyr Marua**, group IT2-2306. Individual course project; the topic comes from the diploma project of the team **Makpyr Marua, Makpyr Alua, Toktarbay Adilet** (a context-aware AI assistant for Rokid smart glasses).
 
-> Status: data collected (Blocks A–D); analysis notebooks 01–05 in progress; report next.
+| Deliverable | File | Built by |
+|---|---|---|
+| Analysis notebook (parts 1–5) | `notebooks/final_project.ipynb` | `python src/run_notebooks.py` |
+| Report (DOCX + PDF, Russian) | `reports/report.docx`, `reports/report.pdf` | `python src/build_report.py` |
+| Dashboard (9 slides) | `dashboard/Smart_Glasses_Assistant_Dashboard.pptx` | `python src/build_dashboard.py` |
+| Main numbers | `reports/summary.md`, `data/processed/insights.csv` | the notebook (do not edit by hand) |
+
+Report and dashboard read the same generated files, so their numbers always match the notebook.
 
 ## Question
 
@@ -65,7 +72,7 @@ Run policy against heat (fanless laptop): AC power only, Low Power Mode off. VLM
 
 ## Cleaning policy
 
-Fixed order, code in `src/clean.py`, shown step by step in `notebooks/02_clean.ipynb`:
+Fixed order, code in `src/clean.py`, shown step by step in part 2 of `notebooks/final_project.ipynb`:
 
 1. Column names → `snake_case`.
 2. Types: `ts_*` → datetime; 0/1 flags → boolean (missing stays missing); labels → category.
@@ -78,7 +85,7 @@ Fixed order, code in `src/clean.py`, shown step by step in `notebooks/02_clean.i
 
 ## Leakage ban (classifier)
 
-Do **not** put in `X` (enforced by an `assert` in notebook 05): `cer`, `wer`, `ocr_text`, `answer_text`, `answer_chars`, `completion_tokens`, stage `*_ms` measured after the answer, `error`, `http_status`, `is_correct` and anything derived from it. Only what is known before the request is sent.
+Do **not** put in `X` (enforced by an `assert` in part 5 of the notebook): `cer`, `wer`, `ocr_text`, `answer_text`, `answer_chars`, `completion_tokens`, stage `*_ms` measured after the answer, `error`, `http_status`, `is_correct` and anything derived from it. Only what is known before the request is sent.
 
 ## How to run
 
@@ -101,11 +108,25 @@ Analysis (only reads `data/raw/`):
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-python src/run_notebooks.py
+python src/run_notebooks.py   # runs notebooks/final_project.ipynb top to bottom (parts 1-5)
+python src/build_report.py    # reports/report.docx and report.pdf from the generated files
+python src/build_dashboard.py # dashboard/Smart_Glasses_Assistant_Dashboard.pptx
 ```
 
-After any change in a notebook: **Restart Kernel → Run All**. Seed: 42 everywhere.
+After any change in the notebook: **Restart Kernel → Run All**. Seed: 42 everywhere.
 
 ## Use of AI
 
-Claude Code (Anthropic, model Claude Opus) was used as a coding assistant under the author's direction: it wrote the first versions of the scripts in `src/` and of the notebooks, ran the benchmark on the author's laptop, and drafted text; the author chose the design (engines, models, blocks, data sources, heat policy, size of the data set), checked the results and is responsible for every line. Every number in the report comes from files produced by the code. The keyword judge is checked by hand by the author (`judge_manual_labels.csv`), not by the AI. Details: chapter 8 of the report.
+The project was designed and led by the author. She first wrote a draft of the pipeline and the analysis herself in Google Colab (that draft notebook was not preserved). Claude Code (Anthropic) was then used as a programming assistant, as the course rules allow (§8: AI as a helper, not a hidden author): it helped turn the draft into the reproducible code of this repository, extend it and optimize it.
+
+| Stage | Author | AI assistant (Claude Code) |
+|---|---|---|
+| Problem statement | research question and sub-questions, link to the diploma NFRs, stakeholder, project rules | — |
+| Draft | first version of the pipeline and analysis code in Google Colab | — |
+| Experiment design | choice of OCR engines and VLMs, blocks A–D, open datasets (COCO, FLEURS), data-set size, heat policy, time budget; approval at every checkpoint | proposed options with time estimates |
+| Data collection | runs on the author's laptop under her control (AC power, Low Power Mode, timing, go/no-go) | helped write the task generators and benchmark runners, launched them |
+| Cleaning, analysis, models | cleaning policy and its order, choice of tests and metrics, interpretation of results | rewrote and extended the code into the final notebook, optimized it |
+| Quality check | labelled 30 model answers by hand to validate the keyword judge (`judge_manual_labels.csv`) | wrote the labelling script, which hides the judge's verdict |
+| Report and dashboard | conclusions, recommendations to the diploma team, review and final edits | drafted the text, built the DOCX/PPTX from the generated files |
+
+All numbers come from files produced by the code; nothing was typed in by hand. The author reviewed the code and can explain each step. Details: chapter 8.5 of the report.

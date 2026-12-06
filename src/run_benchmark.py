@@ -4,7 +4,7 @@
     python src/run_benchmark.py --session 1     # full run, planned session 1 (of 4)
     python src/run_benchmark.py --session 1 --max-minutes 25
 
-Rules (CLAUDE_CODE_TASK.md, phase 3): nothing is dropped or invented. Timeouts and errors
+Rules: nothing is dropped or invented. Timeouts and errors
 are written as they are, a failed task gets exactly one retry with is_retry=true, and cold
 starts stay in the log. The run stops if the laptop is not on AC power or Low Power Mode is on.
 """

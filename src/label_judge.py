@@ -5,7 +5,7 @@
 Shows one answer at a time (WITHOUT the judge's verdict, so it cannot bias the author) and
 records the author's own key press: 1 = correct, 0 = wrong (digits work on any keyboard
 layout). Each answer is saved at once to data/raw/judge_manual_labels.csv, so the script can be closed and restarted: it continues
-where it stopped. Notebook 03 compares these labels with the automatic judge.
+where it stopped. Part 3 of notebooks/final_project.ipynb compares these labels with the automatic judge.
 """
 
 from __future__ import annotations

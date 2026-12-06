@@ -30,8 +30,8 @@ A2_IMAGES_DIR = IMAGES_DIR / "a2"
 
 # Processed outputs (written only by code)
 PROFILE = PROC / "profile.csv"
-REQUESTS_CLEAN = PROC / "requests_clean.csv"        # notebook 02: cleaned log
-REQUESTS_FEATURES = PROC / "requests_features.csv"  # notebook 03: + catalogue, images, features
+REQUESTS_CLEAN = PROC / "requests_clean.csv"        # notebook part 2: cleaned log
+REQUESTS_FEATURES = PROC / "requests_features.csv"  # notebook part 3: + catalogue, images, features
 JUDGE_SAMPLE = PROC / "judge_check_sample.csv"     # answers for the manual check of the keyword judge
 QUALITY = PROC / "quality.csv"
 INSIGHTS = PROC / "insights.csv"

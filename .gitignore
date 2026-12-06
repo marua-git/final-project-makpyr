@@ -25,3 +25,6 @@ Thumbs.db
 .cache/
 data/raw/coco/
 data/raw/fleurs/
+
+# Local planning notes (not part of the submission)
+CLAUDE_CODE_TASK.md
