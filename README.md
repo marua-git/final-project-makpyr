@@ -5,7 +5,8 @@ Author: **Makpyr Marua**, group IT2-2306. Project of the team **Makpyr Marua, Ma
 
 | Deliverable | File | Built by |
 |---|---|---|
-| Analysis notebook (parts 1–5) | `notebooks/final_project.ipynb` | `python src/run_notebooks.py` |
+| Analysis notebook, all parts in one file | `notebooks/final_project.ipynb` | `python src/run_notebooks.py` |
+| Same analysis, one notebook per part | `notebooks/01_ingest_profile.ipynb`, `02_clean`, `03_transform_eda`, `04_inference_tests`, `05_models` | cut from the full notebook by `src/split_notebook.py` (run by `run_notebooks.py`); each also runs on its own |
 | Report (DOCX + PDF, Russian) | `reports/report.docx`, `reports/report.pdf` | `python src/build_report.py` |
 | Dashboard (9 slides) | `dashboard/Smart_Glasses_Assistant_Dashboard.pptx` | `python src/build_dashboard.py` |
 | Main numbers | `reports/summary.md`, `data/processed/insights.csv` | the notebook (do not edit by hand) |
