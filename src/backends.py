@@ -70,6 +70,26 @@ def asr(audio_path):
     return _timed("asr", run)
 
 
+# Whisper language codes; FLEURS calls Kazakh 'kk', the project calls it 'kz'
+WHISPER_LANG = {"en": "en", "ru": "ru", "kz": "kk"}
+
+
+def asr_detail(audio_path, language=None):
+    """Block D: like asr(), but can be told the language and also returns the language Whisper used.
+
+    language=None -> Whisper detects it itself (what Block C does); 'en'/'ru'/'kz' -> given by the app.
+    """
+    import mlx_whisper
+
+    def run():
+        out = mlx_whisper.transcribe(str(audio_path), path_or_hf_repo=WHISPER_REPO,
+                                     language=WHISPER_LANG[language] if language else None)
+        return out["text"].strip(), out.get("language")
+
+    (text, detected), ms = _timed("asr", run)
+    return text, detected, ms
+
+
 # ---------------------------------------------------------------- OCR
 def ocr(engine, image_path):
     if engine == "tesseract":

@@ -1,0 +1,31 @@
+task_id,query_type,lang,reference,answer_text,judge_is_correct
+T0803,count,en,2,There are five elephants.,False
+T0926,count,ru,1,1.,True
+T0677,count,en,2,Two elephants interacting in a grassy field.,True
+T0729,count,ru,1,1,True
+T0936,count,en,1,1,True
+T0906,count,en,1,1,True
+T0918,count,en,1,1,True
+T0813,count,ru,2,Two zebras.,True
+T0689,count,en,1,1,True
+T0656,count,ru,2,Два.,True
+T0641,purpose,en,toilet,Toilet paper.,True
+T0744,purpose,en,truck,Street sign.,False
+T0710,purpose,ru,truck,Для вывоза строительного мусора и прочих отходов.,False
+T0609,purpose,ru,toilet,Для утилизации человеческих отходов.,False
+T0888,purpose,en,train,Transporting goods and people.,True
+T0779,purpose,en,train,"No, no es Modis y Dios.",False
+T0597,purpose,ru,toilet,Для подвешивания полотенец.,False
+T0773,purpose,en,clock,It's a sign for Kitahara Clock Shop.,False
+T0761,purpose,en,clock,To tell time.,True
+T0849,purpose,ru,teddy bear,Игрушки.,True
+T0928,what_is,en,train,Train doors.,True
+T0925,what_is,ru,airplane,Авиалайнер American Connection.,True
+T0856,what_is,en,suitcase,A suitcase on the ground.,True
+T0790,what_is,en,vase,A vase with yellow roses on a table.,True
+T0760,what_is,en,clock,A clock tower.,True
+T0643,what_is,ru,vase,Павлиньи перья в вазе.,True
+T0697,what_is,ru,toilet,Ванная комната.,False
+T0667,what_is,ru,giraffe,Жираф.,True
+T0598,what_is,en,baseball glove,Baseball glove and cap.,True
+T0781,what_is,ru,sandwich,Слоупи с соусом.,False

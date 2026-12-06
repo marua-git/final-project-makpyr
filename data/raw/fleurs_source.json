@@ -1,0 +1,41 @@
+{
+  "dataset": "google/fleurs",
+  "license": "CC BY 4.0",
+  "revision": "70bb2e84b976b7e960aa89f1c648e09c59f894dd",
+  "split": "test",
+  "downloaded": "2026-12-06",
+  "sentences_in_all_3_langs_le_20s": 304,
+  "sentences_used": 100,
+  "files": {
+    "en_us/test.tsv": {
+      "url": "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/en_us/test.tsv",
+      "sha256": "74c046239374deeb60fa63f258f907388093a32bcaa3140965f70ef05c79f7ca"
+    },
+    "en_us/test.tar.gz": {
+      "url": "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/en_us/audio/test.tar.gz",
+      "sha256": "d9c2e37b41aacd41bc283554a0a82b5476b36887049774ecb2819dcaaa55a356"
+    },
+    "ru_ru/test.tsv": {
+      "url": "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/ru_ru/test.tsv",
+      "sha256": "cd54f261220f49afbb4c128633a737eca4a22f6c0a8233d3cc891478d06676e6"
+    },
+    "ru_ru/test.tar.gz": {
+      "url": "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/ru_ru/audio/test.tar.gz",
+      "sha256": "8a0d6a0d23c3421f50c575bcf65d875cd19dadae2f7cabb415024f81b65178b1"
+    },
+    "kk_kz/test.tsv": {
+      "url": "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/kk_kz/test.tsv",
+      "sha256": "16b40d7a3c0a3be482f3bea949d3297ccdd13e42042683ffd298f8b6e469508a"
+    },
+    "kk_kz/test.tar.gz": {
+      "url": "https://huggingface.co/datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/kk_kz/audio/test.tar.gz",
+      "sha256": "f29331a9731a00f544e2cb7d1dbcbb5a4258fd200323811ec837d15dd3c2e8a0"
+    }
+  },
+  "extension": {
+    "date": "2026-12-06",
+    "file": "tasks_fleurs_ext.csv",
+    "sentences": 204,
+    "tasks": 1224
+  }
+}

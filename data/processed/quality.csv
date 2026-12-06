@@ -1,0 +1,8 @@
+table,rows,columns,unique_task_id,duplicate_task_id_rows,missing_share_total_ms,missing_share_all_cells,section,task_id,session_id,issue,action
+raw log,4997.0,35.0,4965.0,32.0,0.0,0.422,before_after,,,,
+clean,4965.0,46.0,4965.0,0.0,0.0,0.362,before_after,,,,
+,,,,,,,dirty_row,T0291,s1,задача прогнана дважды: в пилоте и в своей сессии,"оставлена последняя успешная попытка, n_attempts = 2, ran_in_pilot = True"
+,,,,,,,dirty_row,T0291,s1,холодный старт: модель грузилась в память во время запроса,"строка оставлена, is_cold = True; разбирается отдельно в EDA и как признак модели"
+,,,,,,,dirty_row,T0546,s1,задержка VLM выше верхней границы IQR,"строка оставлена, latency_outlier = True"
+,,,,,,,dirty_row,D0001,d1,"Whisper пишет язык как 'kk', проект — 'kz'",метка приведена к 'kz' по словарю LABELS
+,,,,,,,dirty_row,T0291,s1,флаг пришёл числом 1.0/0.0 вместо логического,"тип boolean, пропуск остаётся пропуском"
